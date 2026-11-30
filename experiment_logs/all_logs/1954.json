@@ -1,0 +1,879 @@
+{
+"BatchID":1954,"UserID":"","RecipeID":38,"Recipe":"Simon & Paul","Status":"Completed","ProcessTime":177,"A0":0,"FinalRinseConductivity_mS":0.000000,"StartedAt":"2023-01-06 11:42:39","Logs": [
+{"tick":0,"name":"Start Log, Version No","value":"4","type":"Batch Info","raw":"14 04 00 00"}
+,{"tick":0,"name":"Software version, master","value":"1.20.1","type":"Batch Info","raw":"1C 01 14 01"}
+,{"tick":0,"name":"Batch status","value":"Start","type":"Batch Info","raw":"17 02 00 00"}
+,{"tick":0,"name":"Batch no.","value":"1954","type":"Batch Info","raw":"15 A2 07 00"}
+,{"tick":0,"name":"Machine ID","value":"66649","type":"Batch Info","raw":"18 59 04 01"}
+,{"tick":0,"name":"Date, year","value":"2023","type":"Date And Time","raw":"02 E7 07 00"}
+,{"tick":0,"name":"Date, month","value":"1","type":"Date And Time","raw":"03 01 00 00"}
+,{"tick":0,"name":"Date, day","value":"6","type":"Date And Time","raw":"04 06 00 00"}
+,{"tick":0,"name":"Date, hour","value":"11","type":"Date And Time","raw":"05 0B 00 00"}
+,{"tick":0,"name":"Date, minute","value":"42","type":"Date And Time","raw":"06 2A 00 00"}
+,{"tick":0,"name":"Date, second","value":"39","type":"Date And Time","raw":"07 27 00 00"}
+,{"tick":0,"name":"Motor speed","value":"0.000000","type":"AO","raw":"DC 00 00 00"}
+,{"tick":0,"name":"Motor Speed","value":"0.000000","type":"AO","raw":"DD 00 00 00"}
+,{"tick":0,"name":"Door 1 Open (Cam Switch)","value":"Off","type":"DI","raw":"64 00 00 06"}
+,{"tick":0,"name":"Door 2 Open (Cam Switch)","value":"Off","type":"DI","raw":"64 00 00 07"}
+,{"tick":0,"name":"Drying Air Filter Monitoring","value":"Off","type":"DI","raw":"64 00 00 08"}
+,{"tick":0,"name":"Act. door 1 / Water valve open","value":"Off","type":"DI","raw":"64 00 00 09"}
+,{"tick":0,"name":"Act. door 2 / Drain valve closed","value":"Off","type":"DI","raw":"64 00 00 0A"}
+,{"tick":0,"name":"Wash pump may run","value":"Off","type":"DI","raw":"64 00 00 0B"}
+,{"tick":0,"name":"Door1 Closed","value":"On","type":"DI","raw":"64 00 00 8C"}
+,{"tick":0,"name":"Door2 Closed","value":"On","type":"DI","raw":"64 00 00 8D"}
+,{"tick":0,"name":"24V Over Current Detect","value":"Off","type":"DI","raw":"64 00 00 0E"}
+,{"tick":0,"name":"Motor Over Cur. Detect","value":"Off","type":"DI","raw":"64 00 00 0F"}
+,{"tick":0,"name":"Supply Power Good","value":"On","type":"DI","raw":"64 00 00 90"}
+,{"tick":0,"name":"Emergency Stop","value":"Off","type":"DI","raw":"65 00 00 00"}
+,{"tick":0,"name":"Pump Pressure","value":"Off","type":"DI","raw":"65 00 00 01"}
+,{"tick":0,"name":"Loading home position","value":"Off","type":"DI","raw":"65 00 00 03"}
+,{"tick":0,"name":"Ready to load","value":"Off","type":"DI","raw":"65 00 00 04"}
+,{"tick":0,"name":"Unloading home position","value":"Off","type":"DI","raw":"65 00 00 06"}
+,{"tick":0,"name":"Ready to Unload","value":"Off","type":"DI","raw":"65 00 00 07"}
+,{"tick":0,"name":"Loading Trolley Ready","value":"Off","type":"DI","raw":"65 00 00 08"}
+,{"tick":0,"name":"Unloading Trolley Ready","value":"Off","type":"DI","raw":"65 00 00 09"}
+,{"tick":0,"name":"K101 24V Over Current Detect","value":"Off","type":"DI","raw":"65 00 00 0E"}
+,{"tick":0,"name":"K101 Motor Over Cur. Detect","value":"Off","type":"DI","raw":"65 00 00 0F"}
+,{"tick":0,"name":"Key 0 Loading side","value":"Off","type":"DI","raw":"68 00 00 00"}
+,{"tick":0,"name":"Key 1 Loading side","value":"Off","type":"DI","raw":"68 00 00 01"}
+,{"tick":0,"name":"Key 2 Loading side","value":"Off","type":"DI","raw":"68 00 00 02"}
+,{"tick":0,"name":"Key 3 Loading side","value":"Off","type":"DI","raw":"68 00 00 03"}
+,{"tick":0,"name":"Key 4 Loading side","value":"Off","type":"DI","raw":"68 00 00 04"}
+,{"tick":0,"name":"Key 5 Loading side","value":"Off","type":"DI","raw":"68 00 00 05"}
+,{"tick":0,"name":"Key 6 Loading side","value":"Off","type":"DI","raw":"68 00 00 06"}
+,{"tick":0,"name":"Key 7 Loading side","value":"Off","type":"DI","raw":"68 00 00 07"}
+,{"tick":0,"name":"Key 8 Loading side","value":"Off","type":"DI","raw":"68 00 00 08"}
+,{"tick":0,"name":"Key 9 Loading side","value":"Off","type":"DI","raw":"68 00 00 09"}
+,{"tick":0,"name":"Key 10 Loading side","value":"Off","type":"DI","raw":"68 00 00 0A"}
+,{"tick":0,"name":"Key 11 Loading side","value":"Off","type":"DI","raw":"68 00 00 0B"}
+,{"tick":0,"name":"Key 0 Unloading side","value":"Off","type":"DI","raw":"68 00 00 0C"}
+,{"tick":0,"name":"Key 1 Unloading side","value":"Off","type":"DI","raw":"68 00 00 0D"}
+,{"tick":0,"name":"Key 2 Unloading side","value":"Off","type":"DI","raw":"68 00 00 0E"}
+,{"tick":0,"name":"Key 3 Unloading side","value":"Off","type":"DI","raw":"68 00 00 0F"}
+,{"tick":0,"name":"Key 4 Unloading side","value":"Off","type":"DI","raw":"68 00 00 10"}
+,{"tick":0,"name":"Key 5 Unloading side","value":"Off","type":"DI","raw":"68 00 00 11"}
+,{"tick":0,"name":"Key 6 Unloading side","value":"Off","type":"DI","raw":"68 00 00 12"}
+,{"tick":0,"name":"Key 7 Unloading side","value":"Off","type":"DI","raw":"68 00 00 13"}
+,{"tick":0,"name":"Key 8 Unloading side","value":"Off","type":"DI","raw":"68 00 00 14"}
+,{"tick":0,"name":"Key 9 Unloading side","value":"Off","type":"DI","raw":"68 00 00 15"}
+,{"tick":0,"name":"Key 10 Unloading side","value":"Off","type":"DI","raw":"68 00 00 16"}
+,{"tick":0,"name":"Key 11 Loading side","value":"Off","type":"DI","raw":"68 00 00 0B"}
+,{"tick":0,"name":"Flow Chemical 1","value":"0.000000","type":"FI","raw":"AA 00 00 00"}
+,{"tick":0,"name":"Flow Chemical 2","value":"0.000000","type":"FI","raw":"AB 00 00 00"}
+,{"tick":0,"name":"Flow Chemical 3","value":"0.000000","type":"FI","raw":"AC 00 00 00"}
+,{"tick":0,"name":"Flow Chemical 4","value":"0.000000","type":"FI","raw":"AD 00 00 00"}
+,{"tick":0,"name":"Flow Water 1","value":"0.000000","type":"FI","raw":"AE 00 00 00"}
+,{"tick":0,"name":"Flow Water Verification","value":"0.000000","type":"FI","raw":"AF 00 00 00"}
+,{"tick":0,"name":"Temperature Wash Tank","value":"65.4","type":"AI","raw":"A0 00 16 54"}
+,{"tick":0,"name":"Temperature Humidity","value":"77.2","type":"AI","raw":"98 00 D4 54"}
+,{"tick":0,"name":"Humidity","value":"6.460938","type":"AI","raw":"97 00 76 46"}
+,{"tick":0,"name":"Temp. Wash Tank Verification","value":"65.2","type":"AI","raw":"A3 00 14 54"}
+,{"tick":0,"name":"Temperature Drying Unit In","value":"164.2","type":"AI","raw":"BE 00 22 59"}
+,{"tick":0,"name":"Temperature Onboard","value":"42.875000","type":"AI","raw":"A8 00 5C 51"}
+,{"tick":0,"name":"Temperature Onboard","value":"43.937500","type":"AI","raw":"A9 00 7E 51"}
+,{"tick":0,"name":"Temperature Onboard","value":"45.000000","type":"AI","raw":"CD 00 A0 51"}
+,{"tick":0,"name":"A0 Value","value":"0.000000","type":"AI","raw":"B0 00 00 00"}
+,{"tick":0,"name":"Humidity","value":"6.460938","type":"AI","raw":"97 00 76 46"}
+,{"tick":0,"name":"Outlet air pressure","value":"0.002045","type":"AI","raw":"D0 00 30 18"}
+,{"tick":0,"name":"Inlet air pressure","value":"0.002192","type":"AI","raw":"D1 00 7D 18"}
+,{"tick":0,"name":"Wash pump pressure","value":"-0.001263","type":"AI","raw":"B7 00 2C 95"}
+,{"tick":0,"name":"Wash pump pressure verification","value":"-0.003157","type":"AI","raw":"D2 00 77 9A"}
+,{"tick":0,"name":"Wash Tank Low Level(4-20mA)","value":"1.000000","type":"AI","raw":"B8 00 00 3C"}
+,{"tick":0,"name":"Wash Tank Low Level and Ctl","value":"0.000342","type":"AI","raw":"B1 00 9C 0D"}
+,{"tick":0,"name":"Wash Tank Filling Level","value":"0.000000","type":"AI","raw":"B2 00 00 00"}
+,{"tick":0,"name":"Level Chemical Canister 3","value":"0.000000","type":"AI","raw":"B5 00 00 00"}
+,{"tick":0,"name":"Level Chemical Canister 4","value":"0.000000","type":"AI","raw":"B6 00 00 00"}
+,{"tick":0,"name":"Level Chemical Canister 1","value":"0.160645","type":"AI","raw":"B3 00 24 31"}
+,{"tick":0,"name":"Level Chemical Canister 2","value":"0.000000","type":"AI","raw":"B4 00 00 00"}
+,{"tick":0,"name":"Wash Pump","value":"Off","type":"DO","raw":"82 00 00 00"}
+,{"tick":0,"name":"Heating Wash Tank","value":"Off","type":"DO","raw":"82 00 00 01"}
+,{"tick":0,"name":"Water Inlet V1 wash chamber","value":"Off","type":"DO","raw":"82 00 00 02"}
+,{"tick":0,"name":"Water Inlet V2 wash chamber","value":"Off","type":"DO","raw":"82 00 00 03"}
+,{"tick":0,"name":"Water Inlet V3 wash chamber","value":"Off","type":"DO","raw":"82 00 00 04"}
+,{"tick":0,"name":"Drain Valve","value":"Off","type":"DO","raw":"82 00 00 05"}
+,{"tick":0,"name":"Blower Drying Unit","value":"Off","type":"DO","raw":"82 00 00 06"}
+,{"tick":0,"name":"Heating Drying Unit","value":"Off","type":"DO","raw":"82 00 00 07"}
+,{"tick":0,"name":"Water Inlet V4 Tank 1","value":"Off","type":"DO","raw":"82 00 00 08"}
+,{"tick":0,"name":"Drain pump","value":"Off","type":"DO","raw":"82 00 00 09"}
+,{"tick":0,"name":"Drain Tank 1 (24V)","value":"Off","type":"DO","raw":"82 00 00 0B"}
+,{"tick":0,"name":"Chemical Dosing Pump 1","value":"Off","type":"DO","raw":"86 00 00 00"}
+,{"tick":0,"name":"Chemical Dosing Pump 2","value":"Off","type":"DO","raw":"86 00 00 01"}
+,{"tick":0,"name":"Motor Output Sel. Relay","value":"On","type":"DO","raw":"82 00 00 8E"}
+,{"tick":0,"name":"Motor Direction Relay 0","value":"Off","type":"DO","raw":"82 00 00 0F"}
+,{"tick":0,"name":"Motor Direction Relay 1","value":"Off","type":"DO","raw":"82 00 00 10"}
+,{"tick":0,"name":"Reset Motor Over Cur.","value":"Off","type":"DO","raw":"82 00 00 11"}
+,{"tick":0,"name":"Cond. Selection Relay 0","value":"Off","type":"DO","raw":"82 00 00 12"}
+,{"tick":0,"name":"Cond. Selection Relay 1","value":"Off","type":"DO","raw":"82 00 00 13"}
+,{"tick":0,"name":"Cond. Selection Relay 2","value":"Off","type":"DO","raw":"82 00 00 14"}
+,{"tick":0,"name":"Cool Drain","value":"Off","type":"DO","raw":"83 00 00 00"}
+,{"tick":0,"name":"Recycle valve","value":"Off","type":"DO","raw":"83 00 00 01"}
+,{"tick":0,"name":"Steam heating","value":"Off","type":"DO","raw":"83 00 00 02"}
+,{"tick":0,"name":"Water Inlet V5 Tank 2","value":"Off","type":"DO","raw":"83 00 00 03"}
+,{"tick":0,"name":"External Signal 2","value":"Off","type":"DO","raw":"83 00 00 04"}
+,{"tick":0,"name":"External Signal 3","value":"Off","type":"DO","raw":"83 00 00 05"}
+,{"tick":0,"name":"Heating Tank 2","value":"Off","type":"DO","raw":"83 00 00 06"}
+,{"tick":0,"name":"Heating Tank 1","value":"Off","type":"DO","raw":"83 00 00 07"}
+,{"tick":0,"name":"Tank 1 Recycling Pump","value":"Off","type":"DO","raw":"83 00 00 08"}
+,{"tick":0,"name":"External Signal 1","value":"Off","type":"DO","raw":"83 00 00 09"}
+,{"tick":0,"name":"Tank 2 Drain Valve","value":"Off","type":"DO","raw":"83 00 00 0A"}
+,{"tick":0,"name":"Power Loader or Printer","value":"Off","type":"DO","raw":"83 00 00 0B"}
+,{"tick":0,"name":"Chemical Dosing Pump 3","value":"Off","type":"DO","raw":"86 00 00 02"}
+,{"tick":0,"name":"Chemical Dosing Pump 4","value":"Off","type":"DO","raw":"86 00 00 03"}
+,{"tick":0,"name":"Motor Select","value":"Off","type":"DO","raw":"83 00 00 0E"}
+,{"tick":0,"name":"Motor Direction0","value":"Off","type":"DO","raw":"83 00 00 0F"}
+,{"tick":0,"name":"Motor Direction1","value":"Off","type":"DO","raw":"83 00 00 10"}
+,{"tick":0,"name":"Reset Motor Over Cur.","value":"Off","type":"DO","raw":"83 00 00 11"}
+,{"tick":0,"name":"Cond. Selection Relay 0","value":"Off","type":"DO","raw":"83 00 00 12"}
+,{"tick":0,"name":"Cond. Selection Relay 1","value":"Off","type":"DO","raw":"83 00 00 13"}
+,{"tick":0,"name":"Cond. Selection Relay 2","value":"Off","type":"DO","raw":"83 00 00 14"}
+,{"tick":0,"name":"Phase started","value":"0","type":"Phase Info","raw":"32 00 00 00"}
+,{"tick":0,"name":"Phase type","value":"Loading","type":"Phase Settings","raw":"33 07 00 00"}
+,{"tick":0,"name":"State change","value":"Main:ExecuteLoadingCloseDoor","type":"Batch Info","raw":"1D 00 06 02"}
+,{"tick":0,"name":"IMS status","value":"Verified","type":"Phase Info","raw":"20 01 00 00"}
+,{"tick":0,"name":"Ended status","value":"Completed","type":"Phase Info","raw":"3B 01 00 00"}
+,{"tick":0,"name":"State change","value":"Main:ExecuteWashing","type":"Batch Info","raw":"1D 00 07 02"}
+,{"tick":29,"name":"Milliseconds since last hour time","value":"29","type":"Batch Info","raw":"1B 1D 00 00"}
+,{"tick":29,"name":"RFID","value":"1:0000","type":"Batch Info","raw":"1F 00 00 01"}
+,{"tick":29,"name":"RFID","value":"2:0000","type":"Batch Info","raw":"1F 00 00 02"}
+,{"tick":29,"name":"RFID","value":"3:0000","type":"Batch Info","raw":"1F 00 00 03"}
+,{"tick":29,"name":"RFID","value":"4:0000","type":"Batch Info","raw":"1F 00 00 04"}
+,{"tick":29,"name":"Program no.","value":"38","type":"Batch Info","raw":"16 26 00 00"}
+,{"tick":29,"name":"Program Name","value":"S","type":"Batch Info","raw":"1E 00 00 53"}
+,{"tick":29,"name":"Program Name","value":"i","type":"Batch Info","raw":"1E 01 00 69"}
+,{"tick":29,"name":"Program Name","value":"m","type":"Batch Info","raw":"1E 02 00 6D"}
+,{"tick":29,"name":"Program Name","value":"o","type":"Batch Info","raw":"1E 03 00 6F"}
+,{"tick":29,"name":"Program Name","value":"n","type":"Batch Info","raw":"1E 04 00 6E"}
+,{"tick":29,"name":"Program Name","value":" ","type":"Batch Info","raw":"1E 05 00 20"}
+,{"tick":29,"name":"Program Name","value":"&","type":"Batch Info","raw":"1E 06 00 26"}
+,{"tick":29,"name":"Program Name","value":" ","type":"Batch Info","raw":"1E 07 00 20"}
+,{"tick":29,"name":"Program Name","value":"P","type":"Batch Info","raw":"1E 08 00 50"}
+,{"tick":29,"name":"Program Name","value":"a","type":"Batch Info","raw":"1E 09 00 61"}
+,{"tick":29,"name":"Program Name","value":"u","type":"Batch Info","raw":"1E 0A 00 75"}
+,{"tick":29,"name":"Program Name","value":"l","type":"Batch Info","raw":"1E 0B 00 6C"}
+,{"tick":29,"name":"Program Name","value":"#0","type":"Batch Info","raw":"1E 0C 00 00"}
+,{"tick":29,"name":"Program duration","value":"187","type":"Program Info","raw":"0B BB 00 00"}
+,{"tick":29,"name":"Flow Chemical 1","value":"0.000000","type":"FI","raw":"AA 00 00 00"}
+,{"tick":29,"name":"Flow Chemical 2","value":"0.000000","type":"FI","raw":"AB 00 00 00"}
+,{"tick":29,"name":"Flow Chemical 3","value":"0.000000","type":"FI","raw":"AC 00 00 00"}
+,{"tick":29,"name":"Flow Chemical 4","value":"0.000000","type":"FI","raw":"AD 00 00 00"}
+,{"tick":29,"name":"Flow Water 1","value":"0.000000","type":"FI","raw":"AE 00 00 00"}
+,{"tick":29,"name":"Flow Water Verification","value":"0.000000","type":"FI","raw":"AF 00 00 00"}
+,{"tick":29,"name":"Temperature Wash Tank","value":"65.4","type":"AI","raw":"A0 00 16 54"}
+,{"tick":29,"name":"Temperature Humidity","value":"77.2","type":"AI","raw":"98 00 D4 54"}
+,{"tick":29,"name":"Humidity","value":"6.460938","type":"AI","raw":"97 00 76 46"}
+,{"tick":29,"name":"Temp. Wash Tank Verification","value":"65.2","type":"AI","raw":"A3 00 14 54"}
+,{"tick":29,"name":"Temperature Drying Unit In","value":"164.2","type":"AI","raw":"BE 00 22 59"}
+,{"tick":29,"name":"Temperature Onboard","value":"42.875000","type":"AI","raw":"A8 00 5C 51"}
+,{"tick":29,"name":"Temperature Onboard","value":"43.937500","type":"AI","raw":"A9 00 7E 51"}
+,{"tick":29,"name":"Temperature Onboard","value":"45.000000","type":"AI","raw":"CD 00 A0 51"}
+,{"tick":29,"name":"A0 Value","value":"0.000000","type":"AI","raw":"B0 00 00 00"}
+,{"tick":29,"name":"Humidity","value":"6.460938","type":"AI","raw":"97 00 76 46"}
+,{"tick":29,"name":"Outlet air pressure","value":"0.002045","type":"AI","raw":"D0 00 30 18"}
+,{"tick":29,"name":"Inlet air pressure","value":"0.002258","type":"AI","raw":"D1 00 A0 18"}
+,{"tick":29,"name":"Wash pump pressure","value":"-0.001263","type":"AI","raw":"B7 00 2C 95"}
+,{"tick":29,"name":"Wash pump pressure verification","value":"-0.003630","type":"AI","raw":"D2 00 6F 9B"}
+,{"tick":29,"name":"Wash Tank Low Level(4-20mA)","value":"1.000000","type":"AI","raw":"B8 00 00 3C"}
+,{"tick":29,"name":"Wash Tank Low Level and Ctl","value":"0.000342","type":"AI","raw":"B1 00 9C 0D"}
+,{"tick":29,"name":"Wash Tank Filling Level","value":"0.000000","type":"AI","raw":"B2 00 00 00"}
+,{"tick":29,"name":"Level Chemical Canister 3","value":"0.000000","type":"AI","raw":"B5 00 00 00"}
+,{"tick":29,"name":"Level Chemical Canister 4","value":"0.000000","type":"AI","raw":"B6 00 00 00"}
+,{"tick":29,"name":"Level Chemical Canister 1","value":"0.160645","type":"AI","raw":"B3 00 24 31"}
+,{"tick":29,"name":"Level Chemical Canister 2","value":"0.000000","type":"AI","raw":"B4 00 00 00"}
+,{"tick":29,"name":"Motor speed","value":"0.000000","type":"AO","raw":"DC 00 00 00"}
+,{"tick":29,"name":"Motor Speed","value":"0.000000","type":"AO","raw":"DD 00 00 00"}
+,{"tick":29,"name":"Remaining program time","value":"186","type":"Program Info","raw":"09 BA 00 00"}
+,{"tick":219,"name":"Milliseconds since last hour time","value":"219","type":"Batch Info","raw":"1B DB 00 00"}
+,{"tick":219,"name":"Temperature Wash Tank","value":"65.4","type":"AI","raw":"A0 00 16 54"}
+,{"tick":219,"name":"Temperature Humidity","value":"77.2","type":"AI","raw":"98 00 D4 54"}
+,{"tick":219,"name":"Humidity","value":"6.460938","type":"AI","raw":"97 00 76 46"}
+,{"tick":219,"name":"Temp. Wash Tank Verification","value":"65.2","type":"AI","raw":"A3 00 14 54"}
+,{"tick":219,"name":"Temperature Drying Unit In","value":"164.2","type":"AI","raw":"BE 00 22 59"}
+,{"tick":219,"name":"Temperature Onboard","value":"42.875000","type":"AI","raw":"A8 00 5C 51"}
+,{"tick":219,"name":"Temperature Onboard","value":"43.968750","type":"AI","raw":"A9 00 7F 51"}
+,{"tick":219,"name":"Temperature Onboard","value":"44.968750","type":"AI","raw":"CD 00 9F 51"}
+,{"tick":219,"name":"A0 Value","value":"0.000000","type":"AI","raw":"B0 00 00 00"}
+,{"tick":219,"name":"Humidity","value":"6.460938","type":"AI","raw":"97 00 76 46"}
+,{"tick":219,"name":"Outlet air pressure","value":"0.002054","type":"AI","raw":"D0 00 35 18"}
+,{"tick":219,"name":"Inlet air pressure","value":"0.002230","type":"AI","raw":"D1 00 91 18"}
+,{"tick":219,"name":"Wash pump pressure","value":"-0.001263","type":"AI","raw":"B7 00 2C 95"}
+,{"tick":219,"name":"Wash pump pressure verification","value":"-0.003157","type":"AI","raw":"D2 00 77 9A"}
+,{"tick":219,"name":"Wash Tank Low Level(4-20mA)","value":"1.000000","type":"AI","raw":"B8 00 00 3C"}
+,{"tick":219,"name":"Wash Tank Low Level and Ctl","value":"0.000342","type":"AI","raw":"B1 00 9C 0D"}
+,{"tick":219,"name":"Wash Tank Filling Level","value":"0.000000","type":"AI","raw":"B2 00 00 00"}
+,{"tick":219,"name":"Level Chemical Canister 3","value":"0.000000","type":"AI","raw":"B5 00 00 00"}
+,{"tick":219,"name":"Level Chemical Canister 4","value":"0.000000","type":"AI","raw":"B6 00 00 00"}
+,{"tick":219,"name":"Level Chemical Canister 1","value":"0.160645","type":"AI","raw":"B3 00 24 31"}
+,{"tick":219,"name":"Level Chemical Canister 2","value":"0.000000","type":"AI","raw":"B4 00 00 00"}
+,{"tick":219,"name":"Phase started","value":"1","type":"Phase Info","raw":"32 01 00 00"}
+,{"tick":219,"name":"Phase type","value":"Prewash","type":"Phase Settings","raw":"33 00 00 00"}
+,{"tick":219,"name":"Water supply","value":"Cold","type":"Phase Settings","raw":"35 01 00 00"}
+,{"tick":219,"name":"Filling","value":"Volume","type":"Phase Settings","raw":"36 01 00 00"}
+,{"tick":219,"name":"Draining","value":"Drain chamber","type":"Phase Settings","raw":"37 00 00 00"}
+,{"tick":219,"name":"Drying","value":"Temperature/Time","type":"Phase Settings","raw":"38 00 00 00"}
+,{"tick":219,"name":"Max. rinse retries","value":"0","type":"Phase Settings","raw":"39 00 00 00"}
+,{"tick":219,"name":"Chemical disinfection","value":"0","type":"Phase Settings","raw":"3C 00 00 00"}
+,{"tick":219,"name":"Extra fill time","value":"0","type":"Phase Settings","raw":"3A 00 00 00"}
+,{"tick":219,"name":"Phase time","value":"30","type":"Phase Settings","raw":"46 1E 00 00"}
+,{"tick":219,"name":"Fill time","value":"0","type":"Phase Settings","raw":"47 00 00 00"}
+,{"tick":219,"name":"Target A0","value":"0","type":"Phase Settings","raw":"48 00 00 00"}
+,{"tick":219,"name":"Phase temperature","value":"0.000000","type":"Phase Settings","raw":"50 00 00 00"}
+,{"tick":219,"name":"Chemi 1 concentration","value":"0.000000","type":"Phase Settings","raw":"51 00 00 00"}
+,{"tick":219,"name":"Chemi 1 temperature","value":"0.000000","type":"Phase Settings","raw":"52 00 00 00"}
+,{"tick":219,"name":"Chemi 2 concentration","value":"0.000000","type":"Phase Settings","raw":"53 00 00 00"}
+,{"tick":219,"name":"Chemi 2 temperature","value":"0.000000","type":"Phase Settings","raw":"54 00 00 00"}
+,{"tick":219,"name":"Chemi 3 concentration","value":"0.000000","type":"Phase Settings","raw":"55 00 00 00"}
+,{"tick":219,"name":"Chemi 3 temperature","value":"0.000000","type":"Phase Settings","raw":"56 00 00 00"}
+,{"tick":219,"name":"Chemi 4 concentration","value":"0.000000","type":"Phase Settings","raw":"57 00 00 00"}
+,{"tick":219,"name":"Chemi 4 temperature","value":"0.000000","type":"Phase Settings","raw":"58 00 00 00"}
+,{"tick":219,"name":"Max. water conductivity","value":"0.000000","type":"Phase Settings","raw":"59 00 00 00"}
+,{"tick":219,"name":"Min. water conductivity","value":"0.000000","type":"Phase Settings","raw":"5A 00 00 00"}
+,{"tick":219,"name":"Fill volume","value":"30.000000","type":"Phase Settings","raw":"5B 80 4F 00"}
+,{"tick":219,"name":"Extra fill volume","value":"0.000000","type":"Phase Settings","raw":"5C 00 00 00"}
+,{"tick":219,"name":"Center target pressure","value":"0.199951","type":"Phase Settings","raw":"5F 66 32 00"}
+,{"tick":219,"name":"Start time stamp","value":"0","type":"Phase Info","raw":"10 00 00 00"}
+,{"tick":219,"name":"Duration average","value":"187","type":"Phase Info","raw":"0F BB 00 00"}
+,{"tick":259,"name":"Water Inlet V2 wash chamber","value":"On","type":"DO","raw":"82 04 00 83"}
+,{"tick":259,"name":"Drain Valve","value":"On","type":"DO","raw":"82 04 00 85"}
+,{"tick":1219,"name":"Wash Tank Low Level and Ctl","value":"0.000459","type":"AI","raw":"B1 01 85 0F"}
+,{"tick":2219,"name":"Wash Tank Low Level and Ctl","value":"0.000441","type":"AI","raw":"B1 02 39 0F"}
+,{"tick":2219,"name":"Humidity","value":"5.835938","type":"AI","raw":"97 02 D6 45"}
+,{"tick":2219,"name":"Flow Water Verification","value":"1.002930","type":"FI","raw":"AF 02 03 3C"}
+,{"tick":3219,"name":"Flow Water 1","value":"1.001953","type":"FI","raw":"AE 03 02 3C"}
+,{"tick":3219,"name":"Humidity","value":"5.300781","type":"AI","raw":"97 03 4D 45"}
+,{"tick":5219,"name":"Flow Water Verification","value":"2.003906","type":"FI","raw":"AF 05 02 40"}
+,{"tick":5219,"name":"Flow Water 1","value":"2.001953","type":"FI","raw":"AE 05 01 40"}
+,{"tick":8219,"name":"Flow Water Verification","value":"3.005859","type":"FI","raw":"AF 08 03 42"}
+,{"tick":8219,"name":"Flow Water 1","value":"3.003906","type":"FI","raw":"AE 08 02 42"}
+,{"tick":10289,"name":"Wash Pump","value":"On","type":"DO","raw":"82 EF 03 80"}
+,{"tick":11219,"name":"Humidity","value":"7.238281","type":"AI","raw":"97 0B 3D 47"}
+,{"tick":11219,"name":"Temperature Humidity","value":"76.8","type":"AI","raw":"98 0B CC 54"}
+,{"tick":11219,"name":"Humidity","value":"7.238281","type":"AI","raw":"97 0B 3D 47"}
+,{"tick":11219,"name":"Flow Water Verification","value":"4.007812","type":"FI","raw":"AF 0B 02 44"}
+,{"tick":11219,"name":"Flow Water 1","value":"4.003906","type":"FI","raw":"AE 0B 01 44"}
+,{"tick":13219,"name":"Humidity","value":"7.730469","type":"AI","raw":"97 0D BB 47"}
+,{"tick":14219,"name":"Flow Water Verification","value":"5.007812","type":"FI","raw":"AF 0E 02 45"}
+,{"tick":14219,"name":"Flow Water 1","value":"5.007812","type":"FI","raw":"AE 0E 02 45"}
+,{"tick":15219,"name":"Humidity","value":"8.304688","type":"AI","raw":"97 0F 27 48"}
+,{"tick":16219,"name":"Humidity","value":"7.781250","type":"AI","raw":"97 10 C8 47"}
+,{"tick":17219,"name":"Flow Water Verification","value":"6.011719","type":"FI","raw":"AF 11 03 46"}
+,{"tick":17219,"name":"Flow Water 1","value":"6.011719","type":"FI","raw":"AE 11 03 46"}
+,{"tick":18219,"name":"Humidity","value":"7.308594","type":"AI","raw":"97 12 4F 47"}
+,{"tick":20219,"name":"Flow Water Verification","value":"7.011719","type":"FI","raw":"AF 14 03 47"}
+,{"tick":20219,"name":"Humidity","value":"7.863281","type":"AI","raw":"97 14 DD 47"}
+,{"tick":20219,"name":"Flow Water 1","value":"7.015625","type":"FI","raw":"AE 14 04 47"}
+,{"tick":22219,"name":"Humidity","value":"8.703125","type":"AI","raw":"97 16 5A 48"}
+,{"tick":23219,"name":"Flow Water Verification","value":"8.015625","type":"FI","raw":"AF 17 02 48"}
+,{"tick":23219,"name":"Humidity","value":"7.156250","type":"AI","raw":"97 17 28 47"}
+,{"tick":23219,"name":"Temperature Humidity","value":"76.2","type":"AI","raw":"98 17 C3 54"}
+,{"tick":23219,"name":"Humidity","value":"7.156250","type":"AI","raw":"97 17 28 47"}
+,{"tick":23219,"name":"Flow Water 1","value":"8.015625","type":"FI","raw":"AE 17 02 48"}
+,{"tick":24219,"name":"Humidity","value":"6.589844","type":"AI","raw":"97 18 97 46"}
+,{"tick":25219,"name":"Humidity","value":"6.183594","type":"AI","raw":"97 19 2F 46"}
+,{"tick":25219,"name":"Flow Water Verification","value":"9.015625","type":"FI","raw":"AF 19 82 48"}
+,{"tick":26219,"name":"Flow Water 1","value":"9.015625","type":"FI","raw":"AE 1A 82 48"}
+,{"tick":28219,"name":"Flow Water Verification","value":"10.015625","type":"FI","raw":"AF 1C 02 49"}
+,{"tick":29219,"name":"Wash pump pressure","value":"0.067871","type":"AI","raw":"B7 1D 58 2C"}
+,{"tick":29219,"name":"Wash pump pressure verification","value":"0.009308","type":"AI","raw":"D2 1D C4 20"}
+,{"tick":29219,"name":"Wash pump pressure","value":"0.273438","type":"AI","raw":"B7 1D 60 34"}
+,{"tick":29219,"name":"Wash pump pressure verification","value":"0.069275","type":"AI","raw":"D2 1D 6F 2C"}
+,{"tick":29219,"name":"Flow Water 1","value":"10.015625","type":"FI","raw":"AE 1D 02 49"}
+,{"tick":30219,"name":"Temp. Wash Tank Verification","value":"64.7","type":"AI","raw":"A3 1E 0B 54"}
+,{"tick":30219,"name":"Temperature Wash Tank","value":"64.9","type":"AI","raw":"A0 1E 0F 54"}
+,{"tick":30219,"name":"Temperature Humidity","value":"75.9","type":"AI","raw":"98 1E BF 54"}
+,{"tick":30219,"name":"Humidity","value":"6.039062","type":"AI","raw":"97 1E 0A 46"}
+,{"tick":31219,"name":"Temperature Wash Tank","value":"63.5","type":"AI","raw":"A0 1F F0 53"}
+,{"tick":31219,"name":"Temperature Humidity","value":"75.9","type":"AI","raw":"98 1F BF 54"}
+,{"tick":31219,"name":"Humidity","value":"12.960938","type":"AI","raw":"97 1F 7B 4A"}
+,{"tick":31219,"name":"Temperature Wash Tank","value":"63.5","type":"AI","raw":"A0 1F F0 53"}
+,{"tick":31219,"name":"Temp. Wash Tank Verification","value":"63.9","type":"AI","raw":"A3 1F FC 53"}
+,{"tick":31219,"name":"Wash Tank Low Level and Ctl","value":"0.000450","type":"AI","raw":"B1 1F 5F 0F"}
+,{"tick":31219,"name":"Flow Water Verification","value":"11.023438","type":"FI","raw":"AF 1F 83 49"}
+,{"tick":32219,"name":"Temperature Wash Tank","value":"62.9","type":"AI","raw":"A0 20 DD 53"}
+,{"tick":32219,"name":"Temperature Humidity","value":"75.9","type":"AI","raw":"98 20 BE 54"}
+,{"tick":32219,"name":"Humidity","value":"13.835938","type":"AI","raw":"97 20 EB 4A"}
+,{"tick":32219,"name":"Temp. Wash Tank Verification","value":"63.1","type":"AI","raw":"A3 20 E4 53"}
+,{"tick":32219,"name":"Flow Water 1","value":"11.015625","type":"FI","raw":"AE 20 82 49"}
+,{"tick":33219,"name":"Humidity","value":"10.078125","type":"AI","raw":"97 21 0A 49"}
+,{"tick":33219,"name":"Temp. Wash Tank Verification","value":"62.6","type":"AI","raw":"A3 21 D2 53"}
+,{"tick":33219,"name":"Temperature Wash Tank","value":"62.4","type":"AI","raw":"A0 21 CE 53"}
+,{"tick":33219,"name":"Temperature Humidity","value":"75.8","type":"AI","raw":"98 21 BC 54"}
+,{"tick":33219,"name":"Humidity","value":"8.750000","type":"AI","raw":"97 21 60 48"}
+,{"tick":34219,"name":"Wash Tank Low Level and Ctl","value":"0.000459","type":"AI","raw":"B1 22 85 0F"}
+,{"tick":34219,"name":"Wash pump pressure","value":"0.056976","type":"AI","raw":"B7 22 4B 2B"}
+,{"tick":34219,"name":"Wash pump pressure verification","value":"0.055695","type":"AI","raw":"D2 22 21 2B"}
+,{"tick":34219,"name":"Wash pump pressure","value":"0.056976","type":"AI","raw":"B7 22 4B 2B"}
+,{"tick":34219,"name":"Flow Water Verification","value":"12.023438","type":"FI","raw":"AF 22 03 4A"}
+,{"tick":34219,"name":"Humidity","value":"11.054688","type":"AI","raw":"97 22 87 49"}
+,{"tick":35219,"name":"Flow Water 1","value":"12.015625","type":"FI","raw":"AE 23 02 4A"}
+,{"tick":37219,"name":"Flow Water Verification","value":"13.023438","type":"FI","raw":"AF 25 83 4A"}
+,{"tick":37219,"name":"Humidity","value":"10.320312","type":"AI","raw":"97 25 29 49"}
+,{"tick":37219,"name":"Temperature Wash Tank","value":"63.0","type":"AI","raw":"A0 25 E0 53"}
+,{"tick":37219,"name":"Temperature Humidity","value":"75.5","type":"AI","raw":"98 25 B8 54"}
+,{"tick":37219,"name":"Humidity","value":"10.320312","type":"AI","raw":"97 25 29 49"}
+,{"tick":37219,"name":"Wash pump pressure","value":"0.207153","type":"AI","raw":"B7 25 A1 32"}
+,{"tick":37219,"name":"Wash pump pressure verification","value":"0.119751","type":"AI","raw":"D2 25 AA 2F"}
+,{"tick":37219,"name":"Wash pump pressure","value":"0.000947","type":"AI","raw":"B7 25 C2 13"}
+,{"tick":37219,"name":"Wash pump pressure verification","value":"0.193604","type":"AI","raw":"D2 25 32 32"}
+,{"tick":38219,"name":"Flow Water 1","value":"13.023438","type":"FI","raw":"AE 26 83 4A"}
+,{"tick":38219,"name":"Temp. Wash Tank Verification","value":"62.0","type":"AI","raw":"A3 26 BF 53"}
+,{"tick":38219,"name":"Temperature Wash Tank","value":"62.2","type":"AI","raw":"A0 26 C8 53"}
+,{"tick":38219,"name":"Temperature Humidity","value":"75.4","type":"AI","raw":"98 26 B7 54"}
+,{"tick":38219,"name":"Humidity","value":"11.296875","type":"AI","raw":"97 26 A6 49"}
+,{"tick":38219,"name":"Wash pump pressure","value":"0.211670","type":"AI","raw":"B7 26 C6 32"}
+,{"tick":38219,"name":"Wash pump pressure verification","value":"0.149658","type":"AI","raw":"D2 26 CA 30"}
+,{"tick":38219,"name":"Wash pump pressure","value":"0.093079","type":"AI","raw":"B7 26 F5 2D"}
+,{"tick":38219,"name":"Wash pump pressure verification","value":"0.209473","type":"AI","raw":"D2 26 B4 32"}
+,{"tick":39219,"name":"Wash pump pressure","value":"0.243774","type":"AI","raw":"B7 27 CD 33"}
+,{"tick":39219,"name":"Wash pump pressure verification","value":"0.156128","type":"AI","raw":"D2 27 FF 30"}
+,{"tick":39219,"name":"Wash pump pressure","value":"0.145386","type":"AI","raw":"B7 27 A7 30"}
+,{"tick":39219,"name":"Wash pump pressure verification","value":"0.242432","type":"AI","raw":"D2 27 C2 33"}
+,{"tick":39219,"name":"Wash pump pressure","value":"0.227051","type":"AI","raw":"B7 27 44 33"}
+,{"tick":39219,"name":"Wash pump pressure verification","value":"0.131714","type":"AI","raw":"D2 27 37 30"}
+,{"tick":39219,"name":"Wash pump pressure","value":"0.057922","type":"AI","raw":"B7 27 6A 2B"}
+,{"tick":39219,"name":"Wash pump pressure verification","value":"0.174561","type":"AI","raw":"D2 27 96 31"}
+,{"tick":39219,"name":"Wash pump pressure","value":"0.227051","type":"AI","raw":"B7 27 44 33"}
+,{"tick":39219,"name":"Wash pump pressure verification","value":"0.117432","type":"AI","raw":"D2 27 84 2F"}
+,{"tick":39219,"name":"Temperature Wash Tank","value":"61.4","type":"AI","raw":"A0 27 AD 53"}
+,{"tick":39219,"name":"Temperature Humidity","value":"75.4","type":"AI","raw":"98 27 B6 54"}
+,{"tick":39219,"name":"Humidity","value":"9.257812","type":"AI","raw":"97 27 A1 48"}
+,{"tick":39219,"name":"Temp. Wash Tank Verification","value":"61.2","type":"AI","raw":"A3 27 A7 53"}
+,{"tick":39219,"name":"Wash pump pressure","value":"0.141113","type":"AI","raw":"B7 27 84 30"}
+,{"tick":39219,"name":"Wash pump pressure verification","value":"0.268066","type":"AI","raw":"D2 27 4A 34"}
+,{"tick":40219,"name":"Flow Water Verification","value":"14.031250","type":"FI","raw":"AF 28 04 4B"}
+,{"tick":40219,"name":"Wash Tank Low Level and Ctl","value":"0.000469","type":"AI","raw":"B1 28 AE 0F"}
+,{"tick":40219,"name":"Temperature Wash Tank","value":"60.4","type":"AI","raw":"A0 28 8D 53"}
+,{"tick":40219,"name":"Temperature Humidity","value":"75.2","type":"AI","raw":"98 28 B4 54"}
+,{"tick":40219,"name":"Humidity","value":"9.328125","type":"AI","raw":"97 28 AA 48"}
+,{"tick":40219,"name":"Temp. Wash Tank Verification","value":"60.2","type":"AI","raw":"A3 28 87 53"}
+,{"tick":40219,"name":"Wash pump pressure","value":"0.229736","type":"AI","raw":"B7 28 5A 33"}
+,{"tick":40219,"name":"Wash pump pressure verification","value":"0.182861","type":"AI","raw":"D2 28 DA 31"}
+,{"tick":40219,"name":"Wash pump pressure","value":"0.104309","type":"AI","raw":"B7 28 AD 2E"}
+,{"tick":40219,"name":"Wash pump pressure verification","value":"0.228027","type":"AI","raw":"D2 28 4C 33"}
+,{"tick":40219,"name":"Wash pump pressure","value":"0.247314","type":"AI","raw":"B7 28 EA 33"}
+,{"tick":40219,"name":"Wash pump pressure verification","value":"0.179688","type":"AI","raw":"D2 28 C0 31"}
+,{"tick":41219,"name":"Wash pump pressure","value":"0.064209","type":"AI","raw":"B7 29 1C 2C"}
+,{"tick":41219,"name":"Wash pump pressure verification","value":"0.176880","type":"AI","raw":"D2 29 A9 31"}
+,{"tick":41219,"name":"Wash pump pressure","value":"0.201660","type":"AI","raw":"B7 29 74 32"}
+,{"tick":41219,"name":"Wash pump pressure verification","value":"0.109070","type":"AI","raw":"D2 29 FB 2E"}
+,{"tick":41219,"name":"Wash pump pressure","value":"0.075134","type":"AI","raw":"B7 29 CF 2C"}
+,{"tick":41219,"name":"Wash pump pressure verification","value":"0.220093","type":"AI","raw":"D2 29 0B 33"}
+,{"tick":41219,"name":"Flow Water 1","value":"14.023438","type":"FI","raw":"AE 29 03 4B"}
+,{"tick":41219,"name":"Humidity","value":"8.523438","type":"AI","raw":"97 29 43 48"}
+,{"tick":41219,"name":"Wash pump pressure","value":"0.238281","type":"AI","raw":"B7 29 A0 33"}
+,{"tick":41219,"name":"Wash pump pressure verification","value":"0.153687","type":"AI","raw":"D2 29 EB 30"}
+,{"tick":41219,"name":"Wash pump pressure","value":"0.035187","type":"AI","raw":"B7 29 81 28"}
+,{"tick":41219,"name":"Wash pump pressure verification","value":"0.158936","type":"AI","raw":"D2 29 16 31"}
+,{"tick":42219,"name":"Wash pump pressure","value":"0.255859","type":"AI","raw":"B7 2A 18 34"}
+,{"tick":42219,"name":"Wash pump pressure verification","value":"0.194580","type":"AI","raw":"D2 2A 3A 32"}
+,{"tick":42219,"name":"Wash Tank Low Level and Ctl","value":"0.000479","type":"AI","raw":"B1 2A DA 0F"}
+,{"tick":42219,"name":"Temperature Wash Tank","value":"59.9","type":"AI","raw":"A0 2A 7C 53"}
+,{"tick":42219,"name":"Temperature Humidity","value":"75.2","type":"AI","raw":"98 2A B4 54"}
+,{"tick":42219,"name":"Humidity","value":"8.523438","type":"AI","raw":"97 2A 43 48"}
+,{"tick":42219,"name":"Temp. Wash Tank Verification","value":"59.4","type":"AI","raw":"A3 2A 6D 53"}
+,{"tick":42219,"name":"Temperature Wash Tank","value":"59.7","type":"AI","raw":"A0 2A 77 53"}
+,{"tick":42219,"name":"Temperature Humidity","value":"75.1","type":"AI","raw":"98 2A B2 54"}
+,{"tick":42219,"name":"Humidity","value":"6.980469","type":"AI","raw":"97 2A FB 46"}
+,{"tick":42219,"name":"Wash pump pressure","value":"0.103027","type":"AI","raw":"B7 2A 98 2E"}
+,{"tick":42219,"name":"Wash pump pressure verification","value":"0.218750","type":"AI","raw":"D2 2A 00 33"}
+,{"tick":42219,"name":"Wash pump pressure","value":"0.256348","type":"AI","raw":"B7 2A 1A 34"}
+,{"tick":42219,"name":"Wash pump pressure verification","value":"0.170410","type":"AI","raw":"D2 2A 74 31"}
+,{"tick":42219,"name":"Wash pump pressure","value":"0.057434","type":"AI","raw":"B7 2A 5A 2B"}
+,{"tick":42219,"name":"Wash pump pressure verification","value":"0.156982","type":"AI","raw":"D2 2A 06 31"}
+,{"tick":43219,"name":"Wash pump pressure","value":"0.204712","type":"AI","raw":"B7 2B 8D 32"}
+,{"tick":43219,"name":"Wash pump pressure verification","value":"0.102112","type":"AI","raw":"D2 2B 89 2E"}
+,{"tick":43219,"name":"Flow Water Verification","value":"15.031250","type":"FI","raw":"AF 2B 84 4B"}
+,{"tick":43219,"name":"Wash Tank Low Level and Ctl","value":"0.000508","type":"AI","raw":"B1 2B 2A 10"}
+,{"tick":43219,"name":"Wash pump pressure","value":"0.109070","type":"AI","raw":"B7 2B FB 2E"}
+,{"tick":43219,"name":"Wash pump pressure verification","value":"0.239746","type":"AI","raw":"D2 2B AC 33"}
+,{"tick":43219,"name":"Wash pump pressure","value":"0.202148","type":"AI","raw":"B7 2B 78 32"}
+,{"tick":43219,"name":"Wash pump pressure verification","value":"0.118835","type":"AI","raw":"D2 2B 9B 2F"}
+,{"tick":43219,"name":"Temperature Wash Tank","value":"58.3","type":"AI","raw":"A0 2B 49 53"}
+,{"tick":43219,"name":"Temperature Humidity","value":"75.1","type":"AI","raw":"98 2B B1 54"}
+,{"tick":43219,"name":"Humidity","value":"5.929688","type":"AI","raw":"97 2B EE 45"}
+,{"tick":43219,"name":"Temperature Wash Tank","value":"58.3","type":"AI","raw":"A0 2B 49 53"}
+,{"tick":43219,"name":"Temp. Wash Tank Verification","value":"58.7","type":"AI","raw":"A3 2B 55 53"}
+,{"tick":43219,"name":"Temp. Wash Tank Verification","value":"58.1","type":"AI","raw":"A3 2B 44 53"}
+,{"tick":43219,"name":"Wash pump pressure","value":"0.058228","type":"AI","raw":"B7 2B 74 2B"}
+,{"tick":43219,"name":"Wash pump pressure verification","value":"0.176880","type":"AI","raw":"D2 2B A9 31"}
+,{"tick":44219,"name":"Wash Tank Low Level and Ctl","value":"0.000630","type":"AI","raw":"B1 2C 2A 11"}
+,{"tick":44219,"name":"Flow Water 1","value":"15.023438","type":"FI","raw":"AE 2C 83 4B"}
+,{"tick":44219,"name":"Temperature Wash Tank","value":"57.3","type":"AI","raw":"A0 2C 2B 53"}
+,{"tick":44219,"name":"Temperature Humidity","value":"75.0","type":"AI","raw":"98 2C B0 54"}
+,{"tick":44219,"name":"Humidity","value":"6.687500","type":"AI","raw":"97 2C B0 46"}
+,{"tick":44219,"name":"Temp. Wash Tank Verification","value":"57.1","type":"AI","raw":"A3 2C 24 53"}
+,{"tick":44219,"name":"Wash pump pressure","value":"0.211182","type":"AI","raw":"B7 2C C2 32"}
+,{"tick":44219,"name":"Wash pump pressure verification","value":"0.158447","type":"AI","raw":"D2 2C 12 31"}
+,{"tick":45219,"name":"Wash Tank Low Level and Ctl","value":"0.067627","type":"AI","raw":"B1 2D 54 2C"}
+,{"tick":45219,"name":"Temperature Wash Tank","value":"56.7","type":"AI","raw":"A0 2D 16 53"}
+,{"tick":45219,"name":"Temperature Humidity","value":"74.9","type":"AI","raw":"98 2D AF 54"}
+,{"tick":45219,"name":"Humidity","value":"5.402344","type":"AI","raw":"97 2D 67 45"}
+,{"tick":45219,"name":"Temp. Wash Tank Verification","value":"56.5","type":"AI","raw":"A3 2D 11 53"}
+,{"tick":45219,"name":"Flow Water Verification","value":"16.031250","type":"FI","raw":"AF 2D 02 4C"}
+,{"tick":46219,"name":"Wash Tank Low Level and Ctl","value":"0.138428","type":"AI","raw":"B1 2E 6E 30"}
+,{"tick":46219,"name":"Temperature Wash Tank","value":"55.4","type":"AI","raw":"A0 2E EE 52"}
+,{"tick":46219,"name":"Temperature Humidity","value":"74.9","type":"AI","raw":"98 2E AE 54"}
+,{"tick":46219,"name":"Humidity","value":"5.804688","type":"AI","raw":"97 2E CE 45"}
+,{"tick":46219,"name":"Temperature Wash Tank","value":"55.4","type":"AI","raw":"A0 2E EE 52"}
+,{"tick":46219,"name":"Temp. Wash Tank Verification","value":"55.8","type":"AI","raw":"A3 2E FA 52"}
+,{"tick":46219,"name":"Temp. Wash Tank Verification","value":"55.2","type":"AI","raw":"A3 2E E7 52"}
+,{"tick":46219,"name":"Wash pump pressure","value":"0.101318","type":"AI","raw":"B7 2E 7C 2E"}
+,{"tick":46219,"name":"Wash pump pressure verification","value":"0.191772","type":"AI","raw":"D2 2E 23 32"}
+,{"tick":46219,"name":"Wash pump pressure","value":"0.232300","type":"AI","raw":"B7 2E 6F 33"}
+,{"tick":46219,"name":"Wash pump pressure verification","value":"0.135132","type":"AI","raw":"D2 2E 53 30"}
+,{"tick":47219,"name":"Wash Tank Low Level and Ctl","value":"0.106995","type":"AI","raw":"B1 2F D9 2E"}
+,{"tick":47219,"name":"Flow Water 1","value":"16.031250","type":"FI","raw":"AE 2F 02 4C"}
+,{"tick":47219,"name":"Temperature Wash Tank","value":"54.2","type":"AI","raw":"A0 2F C5 52"}
+,{"tick":47219,"name":"Temperature Humidity","value":"74.9","type":"AI","raw":"98 2F AE 54"}
+,{"tick":47219,"name":"Humidity","value":"5.531250","type":"AI","raw":"97 2F 88 45"}
+,{"tick":47219,"name":"Temperature Wash Tank","value":"54.2","type":"AI","raw":"A0 2F C5 52"}
+,{"tick":47219,"name":"Temp. Wash Tank Verification","value":"54.6","type":"AI","raw":"A3 2F D2 52"}
+,{"tick":47219,"name":"Temp. Wash Tank Verification","value":"54.0","type":"AI","raw":"A3 2F BF 52"}
+,{"tick":47219,"name":"Wash pump pressure","value":"0.144531","type":"AI","raw":"B7 2F A0 30"}
+,{"tick":47219,"name":"Wash pump pressure verification","value":"0.242432","type":"AI","raw":"D2 2F C2 33"}
+,{"tick":47219,"name":"Wash pump pressure","value":"0.103821","type":"AI","raw":"B7 2F A5 2E"}
+,{"tick":47219,"name":"Wash pump pressure verification","value":"0.193604","type":"AI","raw":"D2 2F 32 32"}
+,{"tick":47219,"name":"Wash pump pressure","value":"0.270996","type":"AI","raw":"B7 2F 56 34"}
+,{"tick":47219,"name":"Wash pump pressure verification","value":"0.167114","type":"AI","raw":"D2 2F 59 31"}
+,{"tick":48219,"name":"Wash Tank Low Level and Ctl","value":"0.085999","type":"AI","raw":"B1 30 81 2D"}
+,{"tick":48219,"name":"Temperature Wash Tank","value":"52.6","type":"AI","raw":"A0 30 94 52"}
+,{"tick":48219,"name":"Temperature Humidity","value":"74.8","type":"AI","raw":"98 30 AD 54"}
+,{"tick":48219,"name":"Humidity","value":"5.437500","type":"AI","raw":"97 30 70 45"}
+,{"tick":48219,"name":"Temperature Wash Tank","value":"52.6","type":"AI","raw":"A0 30 94 52"}
+,{"tick":48219,"name":"Temp. Wash Tank Verification","value":"53.1","type":"AI","raw":"A3 30 A3 52"}
+,{"tick":48219,"name":"Temp. Wash Tank Verification","value":"52.3","type":"AI","raw":"A3 30 8B 52"}
+,{"tick":48219,"name":"Flow Water Verification","value":"17.031250","type":"FI","raw":"AF 30 42 4C"}
+,{"tick":49219,"name":"Wash Tank Low Level and Ctl","value":"0.149658","type":"AI","raw":"B1 31 CA 30"}
+,{"tick":49219,"name":"Temperature Wash Tank","value":"50.4","type":"AI","raw":"A0 31 4E 52"}
+,{"tick":49219,"name":"Temperature Humidity","value":"74.8","type":"AI","raw":"98 31 AD 54"}
+,{"tick":49219,"name":"Humidity","value":"5.195312","type":"AI","raw":"97 31 32 45"}
+,{"tick":49219,"name":"Temperature Wash Tank","value":"50.4","type":"AI","raw":"A0 31 4E 52"}
+,{"tick":49219,"name":"Temp. Wash Tank Verification","value":"51.2","type":"AI","raw":"A3 31 66 52"}
+,{"tick":49219,"name":"Temp. Wash Tank Verification","value":"50.2","type":"AI","raw":"A3 31 47 52"}
+,{"tick":50219,"name":"Flow Water 1","value":"17.031250","type":"FI","raw":"AE 32 42 4C"}
+,{"tick":50219,"name":"Wash Tank Low Level and Ctl","value":"0.145264","type":"AI","raw":"B1 32 A6 30"}
+,{"tick":50219,"name":"Temperature Wash Tank","value":"48.9","type":"AI","raw":"A0 32 1E 52"}
+,{"tick":50219,"name":"Temperature Humidity","value":"74.8","type":"AI","raw":"98 32 AC 54"}
+,{"tick":50219,"name":"Humidity","value":"6.242188","type":"AI","raw":"97 32 3E 46"}
+,{"tick":50219,"name":"Temperature Wash Tank","value":"48.9","type":"AI","raw":"A0 32 1C 52"}
+,{"tick":50219,"name":"Temp. Wash Tank Verification","value":"49.3","type":"AI","raw":"A3 32 2B 52"}
+,{"tick":50219,"name":"Temp. Wash Tank Verification","value":"48.7","type":"AI","raw":"A3 32 16 52"}
+,{"tick":51219,"name":"Wash Tank Low Level and Ctl","value":"0.152100","type":"AI","raw":"B1 33 DE 30"}
+,{"tick":51219,"name":"Temperature Wash Tank","value":"47.2","type":"AI","raw":"A0 33 E5 51"}
+,{"tick":51219,"name":"Temperature Humidity","value":"74.7","type":"AI","raw":"98 33 AB 54"}
+,{"tick":51219,"name":"Humidity","value":"5.613281","type":"AI","raw":"97 33 9D 45"}
+,{"tick":51219,"name":"Temperature Wash Tank","value":"47.2","type":"AI","raw":"A0 33 E5 51"}
+,{"tick":51219,"name":"Temp. Wash Tank Verification","value":"47.8","type":"AI","raw":"A3 33 FA 51"}
+,{"tick":51219,"name":"Temp. Wash Tank Verification","value":"46.9","type":"AI","raw":"A3 33 DD 51"}
+,{"tick":51219,"name":"Flow Water Verification","value":"18.031250","type":"FI","raw":"AF 33 82 4C"}
+,{"tick":52219,"name":"Wash Tank Low Level and Ctl","value":"0.166016","type":"AI","raw":"B1 34 50 31"}
+,{"tick":52219,"name":"Temperature Wash Tank","value":"45.7","type":"AI","raw":"A0 34 B5 51"}
+,{"tick":52219,"name":"Temperature Humidity","value":"74.6","type":"AI","raw":"98 34 AA 54"}
+,{"tick":52219,"name":"Humidity","value":"5.558594","type":"AI","raw":"97 34 8F 45"}
+,{"tick":52219,"name":"Temperature Wash Tank","value":"45.6","type":"AI","raw":"A0 34 B3 51"}
+,{"tick":52219,"name":"Temp. Wash Tank Verification","value":"46.2","type":"AI","raw":"A3 34 C5 51"}
+,{"tick":52219,"name":"Temp. Wash Tank Verification","value":"45.4","type":"AI","raw":"A3 34 AE 51"}
+,{"tick":52219,"name":"Wash pump pressure","value":"0.362061","type":"AI","raw":"B7 34 CB 35"}
+,{"tick":52219,"name":"Wash pump pressure verification","value":"0.360107","type":"AI","raw":"D2 34 C3 35"}
+,{"tick":53219,"name":"Flow Water 1","value":"18.031250","type":"FI","raw":"AE 35 82 4C"}
+,{"tick":53219,"name":"Wash Tank Low Level and Ctl","value":"0.169922","type":"AI","raw":"B1 35 70 31"}
+,{"tick":53219,"name":"Temperature Wash Tank","value":"44.5","type":"AI","raw":"A0 35 90 51"}
+,{"tick":53219,"name":"Temperature Humidity","value":"74.6","type":"AI","raw":"98 35 AA 54"}
+,{"tick":53219,"name":"Humidity","value":"6.125000","type":"AI","raw":"97 35 20 46"}
+,{"tick":53219,"name":"Temperature Wash Tank","value":"44.5","type":"AI","raw":"A0 35 90 51"}
+,{"tick":53219,"name":"Temp. Wash Tank Verification","value":"44.7","type":"AI","raw":"A3 35 97 51"}
+,{"tick":53219,"name":"Temp. Wash Tank Verification","value":"44.3","type":"AI","raw":"A3 35 89 51"}
+,{"tick":54219,"name":"Flow Water Verification","value":"19.046875","type":"FI","raw":"AF 36 C3 4C"}
+,{"tick":54219,"name":"Temperature Wash Tank","value":"43.4","type":"AI","raw":"A0 36 6C 51"}
+,{"tick":54219,"name":"Temperature Humidity","value":"74.6","type":"AI","raw":"98 36 A9 54"}
+,{"tick":54219,"name":"Humidity","value":"5.742188","type":"AI","raw":"97 36 BE 45"}
+,{"tick":54219,"name":"Temperature Wash Tank","value":"43.3","type":"AI","raw":"A0 36 6A 51"}
+,{"tick":54219,"name":"Temp. Wash Tank Verification","value":"43.8","type":"AI","raw":"A3 36 78 51"}
+,{"tick":54219,"name":"Temp. Wash Tank Verification","value":"43.1","type":"AI","raw":"A3 36 63 51"}
+,{"tick":54219,"name":"Wash Tank Low Level and Ctl","value":"0.174438","type":"AI","raw":"B1 36 95 31"}
+,{"tick":55219,"name":"Temperature Wash Tank","value":"42.3","type":"AI","raw":"A0 37 49 51"}
+,{"tick":55219,"name":"Temperature Humidity","value":"74.6","type":"AI","raw":"98 37 A9 54"}
+,{"tick":55219,"name":"Humidity","value":"5.742188","type":"AI","raw":"97 37 BE 45"}
+,{"tick":55219,"name":"Temperature Wash Tank","value":"42.2","type":"AI","raw":"A0 37 47 51"}
+,{"tick":55219,"name":"Temp. Wash Tank Verification","value":"42.4","type":"AI","raw":"A3 37 4E 51"}
+,{"tick":55219,"name":"Temp. Wash Tank Verification","value":"42.1","type":"AI","raw":"A3 37 42 51"}
+,{"tick":55219,"name":"Wash Tank Low Level and Ctl","value":"0.178223","type":"AI","raw":"B1 37 B4 31"}
+,{"tick":56219,"name":"Flow Water 1","value":"19.031250","type":"FI","raw":"AE 38 C2 4C"}
+,{"tick":56219,"name":"Temperature Wash Tank","value":"41.1","type":"AI","raw":"A0 38 24 51"}
+,{"tick":56219,"name":"Temperature Humidity","value":"74.5","type":"AI","raw":"98 38 A8 54"}
+,{"tick":56219,"name":"Humidity","value":"5.644531","type":"AI","raw":"97 38 A5 45"}
+,{"tick":56219,"name":"Temperature Wash Tank","value":"41.1","type":"AI","raw":"A0 38 24 51"}
+,{"tick":56219,"name":"Temp. Wash Tank Verification","value":"41.3","type":"AI","raw":"A3 38 2B 51"}
+,{"tick":56219,"name":"Temp. Wash Tank Verification","value":"40.9","type":"AI","raw":"A3 38 1D 51"}
+,{"tick":56219,"name":"Wash Tank Low Level and Ctl","value":"0.182251","type":"AI","raw":"B1 38 D5 31"}
+,{"tick":57219,"name":"Flow Water Verification","value":"20.046875","type":"FI","raw":"AF 39 03 4D"}
+,{"tick":57219,"name":"Temperature Wash Tank","value":"40.3","type":"AI","raw":"A0 39 0B 51"}
+,{"tick":57219,"name":"Temperature Humidity","value":"74.5","type":"AI","raw":"98 39 A8 54"}
+,{"tick":57219,"name":"Humidity","value":"5.656250","type":"AI","raw":"97 39 A8 45"}
+,{"tick":57219,"name":"Temp. Wash Tank Verification","value":"40.2","type":"AI","raw":"A3 39 05 51"}
+,{"tick":57219,"name":"Wash pump pressure","value":"0.807617","type":"AI","raw":"B7 39 76 3A"}
+,{"tick":57219,"name":"Wash pump pressure verification","value":"0.807129","type":"AI","raw":"D2 39 75 3A"}
+,{"tick":57219,"name":"Wash pump pressure","value":"0.807617","type":"AI","raw":"B7 39 76 3A"}
+,{"tick":58219,"name":"Wash Tank Low Level and Ctl","value":"0.186035","type":"AI","raw":"B1 3A F4 31"}
+,{"tick":58219,"name":"Temperature Wash Tank","value":"39.8","type":"AI","raw":"A0 3A F9 50"}
+,{"tick":58219,"name":"Temperature Humidity","value":"74.4","type":"AI","raw":"98 3A A7 54"}
+,{"tick":58219,"name":"Humidity","value":"5.832031","type":"AI","raw":"97 3A D5 45"}
+,{"tick":59219,"name":"Temp. Wash Tank Verification","value":"39.3","type":"AI","raw":"A3 3B EB 50"}
+,{"tick":59219,"name":"Temperature Wash Tank","value":"39.5","type":"AI","raw":"A0 3B F1 50"}
+,{"tick":59219,"name":"Temperature Humidity","value":"74.4","type":"AI","raw":"98 3B A6 54"}
+,{"tick":59219,"name":"Humidity","value":"5.875000","type":"AI","raw":"97 3B E0 45"}
+,{"tick":59219,"name":"Flow Water 1","value":"20.031250","type":"FI","raw":"AE 3B 02 4D"}
+,{"tick":60219,"name":"Wash Tank Low Level and Ctl","value":"0.189819","type":"AI","raw":"B1 3C 13 32"}
+,{"tick":60219,"name":"Temperature Wash Tank","value":"39.0","type":"AI","raw":"A0 3C E0 50"}
+,{"tick":60219,"name":"Temperature Humidity","value":"74.4","type":"AI","raw":"98 3C A6 54"}
+,{"tick":60219,"name":"Humidity","value":"6.222656","type":"AI","raw":"97 3C 39 46"}
+,{"tick":60219,"name":"Temp. Wash Tank Verification","value":"38.8","type":"AI","raw":"A3 3C D8 50"}
+,{"tick":60219,"name":"Flow Water Verification","value":"21.046875","type":"FI","raw":"AF 3C 43 4D"}
+,{"tick":61219,"name":"Temperature Wash Tank","value":"38.4","type":"AI","raw":"A0 3D CE 50"}
+,{"tick":61219,"name":"Temperature Humidity","value":"74.3","type":"AI","raw":"98 3D A5 54"}
+,{"tick":61219,"name":"Humidity","value":"6.265625","type":"AI","raw":"97 3D 44 46"}
+,{"tick":61219,"name":"Temp. Wash Tank Verification","value":"38.2","type":"AI","raw":"A3 3D C6 50"}
+,{"tick":61219,"name":"Temperature Wash Tank","value":"38.2","type":"AI","raw":"A0 3D C8 50"}
+,{"tick":61219,"name":"Temperature Humidity","value":"74.3","type":"AI","raw":"98 3D A5 54"}
+,{"tick":61219,"name":"Humidity","value":"6.265625","type":"AI","raw":"97 3D 44 46"}
+,{"tick":62219,"name":"Flow Water 1","value":"21.031250","type":"FI","raw":"AE 3E 42 4D"}
+,{"tick":62219,"name":"Wash Tank Low Level and Ctl","value":"0.193604","type":"AI","raw":"B1 3E 32 32"}
+,{"tick":62219,"name":"Wash pump pressure","value":"0.914062","type":"AI","raw":"B7 3E 50 3B"}
+,{"tick":62219,"name":"Wash pump pressure verification","value":"0.913086","type":"AI","raw":"D2 3E 4E 3B"}
+,{"tick":62219,"name":"Wash pump pressure","value":"0.914062","type":"AI","raw":"B7 3E 50 3B"}
+,{"tick":63219,"name":"Flow Water Verification","value":"22.046875","type":"FI","raw":"AF 3F 83 4D"}
+,{"tick":63219,"name":"Temperature Wash Tank","value":"37.7","type":"AI","raw":"A0 3F B7 50"}
+,{"tick":63219,"name":"Temperature Humidity","value":"74.2","type":"AI","raw":"98 3F A4 54"}
+,{"tick":63219,"name":"Humidity","value":"6.203125","type":"AI","raw":"97 3F 34 46"}
+,{"tick":63219,"name":"Temp. Wash Tank Verification","value":"37.5","type":"AI","raw":"A3 3F B1 50"}
+,{"tick":63219,"name":"Temperature Wash Tank","value":"37.7","type":"AI","raw":"A0 3F B5 50"}
+,{"tick":63219,"name":"Temperature Humidity","value":"74.2","type":"AI","raw":"98 3F A4 54"}
+,{"tick":63219,"name":"Humidity","value":"6.203125","type":"AI","raw":"97 3F 34 46"}
+,{"tick":65219,"name":"Flow Water 1","value":"22.031250","type":"FI","raw":"AE 41 82 4D"}
+,{"tick":65219,"name":"Temperature Wash Tank","value":"37.1","type":"AI","raw":"A0 41 A4 50"}
+,{"tick":65219,"name":"Temperature Humidity","value":"74.1","type":"AI","raw":"98 41 A2 54"}
+,{"tick":65219,"name":"Humidity","value":"6.269531","type":"AI","raw":"97 41 45 46"}
+,{"tick":65219,"name":"Flow Water Verification","value":"23.046875","type":"FI","raw":"AF 41 C3 4D"}
+,{"tick":66219,"name":"Temp. Wash Tank Verification","value":"36.9","type":"AI","raw":"A3 42 9E 50"}
+,{"tick":66219,"name":"Temperature Wash Tank","value":"37.1","type":"AI","raw":"A0 42 A2 50"}
+,{"tick":66219,"name":"Temperature Humidity","value":"74.1","type":"AI","raw":"98 42 A2 54"}
+,{"tick":66219,"name":"Humidity","value":"6.160156","type":"AI","raw":"97 42 29 46"}
+,{"tick":66219,"name":"Wash Tank Low Level and Ctl","value":"0.197632","type":"AI","raw":"B1 42 53 32"}
+,{"tick":68219,"name":"Flow Water 1","value":"23.031250","type":"FI","raw":"AE 44 C2 4D"}
+,{"tick":68219,"name":"Temperature Wash Tank","value":"36.5","type":"AI","raw":"A0 44 90 50"}
+,{"tick":68219,"name":"Temperature Humidity","value":"74.0","type":"AI","raw":"98 44 A0 54"}
+,{"tick":68219,"name":"Humidity","value":"6.089844","type":"AI","raw":"97 44 17 46"}
+,{"tick":68219,"name":"Flow Water Verification","value":"24.046875","type":"FI","raw":"AF 44 03 4E"}
+,{"tick":69219,"name":"Temp. Wash Tank Verification","value":"36.2","type":"AI","raw":"A3 45 88 50"}
+,{"tick":69219,"name":"Temperature Wash Tank","value":"36.4","type":"AI","raw":"A0 45 8D 50"}
+,{"tick":69219,"name":"Temperature Humidity","value":"74.0","type":"AI","raw":"98 45 A0 54"}
+,{"tick":69219,"name":"Humidity","value":"6.058594","type":"AI","raw":"97 45 0F 46"}
+,{"tick":70219,"name":"Humidity","value":"6.394531","type":"AI","raw":"97 46 65 46"}
+,{"tick":70219,"name":"Wash Tank Low Level and Ctl","value":"0.201660","type":"AI","raw":"B1 46 74 32"}
+,{"tick":71219,"name":"Flow Water 1","value":"24.031250","type":"FI","raw":"AE 47 02 4E"}
+,{"tick":71219,"name":"Flow Water Verification","value":"25.046875","type":"FI","raw":"AF 47 43 4E"}
+,{"tick":71219,"name":"Temperature Wash Tank","value":"35.9","type":"AI","raw":"A0 47 7C 50"}
+,{"tick":71219,"name":"Temperature Humidity","value":"73.9","type":"AI","raw":"98 47 9E 54"}
+,{"tick":71219,"name":"Humidity","value":"6.226562","type":"AI","raw":"97 47 3A 46"}
+,{"tick":72219,"name":"Temp. Wash Tank Verification","value":"35.6","type":"AI","raw":"A3 48 74 50"}
+,{"tick":72219,"name":"Temperature Wash Tank","value":"35.8","type":"AI","raw":"A0 48 7A 50"}
+,{"tick":72219,"name":"Temperature Humidity","value":"73.9","type":"AI","raw":"98 48 9E 54"}
+,{"tick":72219,"name":"Humidity","value":"6.226562","type":"AI","raw":"97 48 3A 46"}
+,{"tick":73219,"name":"Humidity","value":"6.683594","type":"AI","raw":"97 49 AF 46"}
+,{"tick":73219,"name":"Flow Water 1","value":"25.046875","type":"FI","raw":"AE 49 43 4E"}
+,{"tick":74219,"name":"Flow Water Verification","value":"26.062500","type":"FI","raw":"AF 4A 84 4E"}
+,{"tick":74219,"name":"Temperature Wash Tank","value":"35.3","type":"AI","raw":"A0 4A 69 50"}
+,{"tick":74219,"name":"Temperature Humidity","value":"73.8","type":"AI","raw":"98 4A 9C 54"}
+,{"tick":74219,"name":"Humidity","value":"6.460938","type":"AI","raw":"97 4A 76 46"}
+,{"tick":75219,"name":"Temp. Wash Tank Verification","value":"35.0","type":"AI","raw":"A3 4B 61 50"}
+,{"tick":75219,"name":"Temperature Wash Tank","value":"35.2","type":"AI","raw":"A0 4B 67 50"}
+,{"tick":75219,"name":"Temperature Humidity","value":"73.8","type":"AI","raw":"98 4B 9C 54"}
+,{"tick":75219,"name":"Humidity","value":"6.460938","type":"AI","raw":"97 4B 76 46"}
+,{"tick":75219,"name":"Wash Tank Low Level and Ctl","value":"0.205811","type":"AI","raw":"B1 4B 96 32"}
+,{"tick":76219,"name":"Flow Water 1","value":"26.046875","type":"FI","raw":"AE 4C 83 4E"}
+,{"tick":77219,"name":"Flow Water Verification","value":"27.062500","type":"FI","raw":"AF 4D C4 4E"}
+,{"tick":77219,"name":"Temperature Wash Tank","value":"34.7","type":"AI","raw":"A0 4D 56 50"}
+,{"tick":77219,"name":"Temperature Humidity","value":"73.6","type":"AI","raw":"98 4D 9A 54"}
+,{"tick":77219,"name":"Humidity","value":"6.300781","type":"AI","raw":"97 4D 4D 46"}
+,{"tick":78219,"name":"Temp. Wash Tank Verification","value":"34.5","type":"AI","raw":"A3 4E 50 50"}
+,{"tick":78219,"name":"Temperature Wash Tank","value":"34.6","type":"AI","raw":"A0 4E 54 50"}
+,{"tick":78219,"name":"Temperature Humidity","value":"73.6","type":"AI","raw":"98 4E 9A 54"}
+,{"tick":78219,"name":"Humidity","value":"6.300781","type":"AI","raw":"97 4E 4D 46"}
+,{"tick":79219,"name":"Flow Water 1","value":"27.046875","type":"FI","raw":"AE 4F C3 4E"}
+,{"tick":79219,"name":"Humidity","value":"6.652344","type":"AI","raw":"97 4F A7 46"}
+,{"tick":80219,"name":"Flow Water Verification","value":"28.062500","type":"FI","raw":"AF 50 04 4F"}
+,{"tick":80219,"name":"Wash Tank Low Level and Ctl","value":"0.210083","type":"AI","raw":"B1 50 B9 32"}
+,{"tick":81219,"name":"Temperature Wash Tank","value":"34.1","type":"AI","raw":"A0 51 43 50"}
+,{"tick":81219,"name":"Temperature Humidity","value":"73.5","type":"AI","raw":"98 51 98 54"}
+,{"tick":81219,"name":"Humidity","value":"6.601562","type":"AI","raw":"97 51 9A 46"}
+,{"tick":81219,"name":"Temp. Wash Tank Verification","value":"34.0","type":"AI","raw":"A3 51 3F 50"}
+,{"tick":81219,"name":"Temperature Wash Tank","value":"34.1","type":"AI","raw":"A0 51 43 50"}
+,{"tick":81219,"name":"Temperature Humidity","value":"73.5","type":"AI","raw":"98 51 98 54"}
+,{"tick":81219,"name":"Humidity","value":"6.601562","type":"AI","raw":"97 51 9A 46"}
+,{"tick":82219,"name":"Flow Water 1","value":"28.046875","type":"FI","raw":"AE 52 03 4F"}
+,{"tick":82219,"name":"Flow Water Verification","value":"29.062500","type":"FI","raw":"AF 52 44 4F"}
+,{"tick":84219,"name":"Temperature Wash Tank","value":"33.5","type":"AI","raw":"A0 54 31 50"}
+,{"tick":84219,"name":"Temperature Humidity","value":"73.4","type":"AI","raw":"98 54 96 54"}
+,{"tick":84219,"name":"Humidity","value":"6.593750","type":"AI","raw":"97 54 98 46"}
+,{"tick":84219,"name":"Temp. Wash Tank Verification","value":"33.4","type":"AI","raw":"A3 54 2D 50"}
+,{"tick":84219,"name":"Temperature Wash Tank","value":"33.5","type":"AI","raw":"A0 54 31 50"}
+,{"tick":84219,"name":"Temperature Humidity","value":"73.4","type":"AI","raw":"98 54 96 54"}
+,{"tick":84219,"name":"Humidity","value":"6.593750","type":"AI","raw":"97 54 98 46"}
+,{"tick":85219,"name":"Flow Water 1","value":"29.046875","type":"FI","raw":"AE 55 43 4F"}
+,{"tick":85219,"name":"Flow Water Verification","value":"30.062500","type":"FI","raw":"AF 55 84 4F"}
+,{"tick":86219,"name":"Wash Tank Low Level and Ctl","value":"0.214478","type":"AI","raw":"B1 56 DD 32"}
+,{"tick":87219,"name":"Temperature Wash Tank","value":"33.0","type":"AI","raw":"A0 57 20 50"}
+,{"tick":87219,"name":"Temperature Humidity","value":"73.2","type":"AI","raw":"98 57 94 54"}
+,{"tick":87219,"name":"Humidity","value":"6.667969","type":"AI","raw":"97 57 AB 46"}
+,{"tick":87219,"name":"Temp. Wash Tank Verification","value":"32.9","type":"AI","raw":"A3 57 1C 50"}
+,{"tick":87219,"name":"Temperature Wash Tank","value":"33.0","type":"AI","raw":"A0 57 20 50"}
+,{"tick":87219,"name":"Temperature Humidity","value":"73.2","type":"AI","raw":"98 57 94 54"}
+,{"tick":87219,"name":"Humidity","value":"6.667969","type":"AI","raw":"97 57 AB 46"}
+,{"tick":87219,"name":"IMS status","value":"Verified","type":"Phase Info","raw":"20 01 00 00"}
+,{"tick":88430,"name":"Milliseconds since last hour time","value":"88430","type":"Batch Info","raw":"1B 6E 59 01"}
+,{"tick":88430,"name":"Hold time","value":"Started","type":"Phase Info","raw":"41 01 00 00"}
+,{"tick":88430,"name":"Temperature Wash Tank","value":"32.8","type":"AI","raw":"A0 00 1B 50"}
+,{"tick":88430,"name":"Temperature Humidity","value":"73.2","type":"AI","raw":"98 00 93 54"}
+,{"tick":88430,"name":"Humidity","value":"6.632812","type":"AI","raw":"97 00 A2 46"}
+,{"tick":88430,"name":"Temp. Wash Tank Verification","value":"32.7","type":"AI","raw":"A3 00 16 50"}
+,{"tick":88430,"name":"Wash pump pressure","value":"0.928711","type":"AI","raw":"B7 00 6E 3B"}
+,{"tick":88430,"name":"Wash pump pressure verification","value":"0.926758","type":"AI","raw":"D2 00 6A 3B"}
+,{"tick":88430,"name":"Water Inlet V2 wash chamber","value":"Off","type":"DO","raw":"82 00 00 03"}
+,{"tick":88430,"name":"Flow Water 1","value":"30.046875","type":"FI","raw":"AE 00 83 4F"}
+,{"tick":88430,"name":"Flow Water Verification","value":"31.062500","type":"FI","raw":"AF 00 C4 4F"}
+,{"tick":88430,"name":"Temperature Onboard","value":"44.468750","type":"AI","raw":"CD 00 8F 51"}
+,{"tick":90430,"name":"Wash Tank Low Level and Ctl","value":"0.218994","type":"AI","raw":"B1 02 02 33"}
+,{"tick":90430,"name":"IMS status","value":"Verified","type":"Phase Info","raw":"20 01 00 00"}
+,{"tick":90430,"name":"Water 1 consumption","value":"30.281250","type":"Phase Info","raw":"28 92 4F 00"}
+,{"tick":90430,"name":"Water 2 consumption","value":"31.234375","type":"Phase Info","raw":"29 CF 4F 00"}
+,{"tick":91430,"name":"Temperature Wash Tank","value":"32.3","type":"AI","raw":"A0 03 09 50"}
+,{"tick":91430,"name":"Temperature Humidity","value":"73.1","type":"AI","raw":"98 03 91 54"}
+,{"tick":91430,"name":"Humidity","value":"6.527344","type":"AI","raw":"97 03 87 46"}
+,{"tick":91430,"name":"Temp. Wash Tank Verification","value":"32.1","type":"AI","raw":"A3 03 03 50"}
+,{"tick":91430,"name":"Temperature Wash Tank","value":"32.3","type":"AI","raw":"A0 03 09 50"}
+,{"tick":91430,"name":"Temperature Humidity","value":"73.1","type":"AI","raw":"98 03 91 54"}
+,{"tick":91430,"name":"Humidity","value":"6.527344","type":"AI","raw":"97 03 87 46"}
+,{"tick":92430,"name":"Humidity","value":"7.070312","type":"AI","raw":"97 04 12 47"}
+,{"tick":95430,"name":"Humidity","value":"6.605469","type":"AI","raw":"97 07 9B 46"}
+,{"tick":96430,"name":"Humidity","value":"6.960938","type":"AI","raw":"97 08 F6 46"}
+,{"tick":99430,"name":"Temperature Onboard","value":"44.468750","type":"AI","raw":"A9 0B 8F 51"}
+,{"tick":102430,"name":"Humidity","value":"7.476562","type":"AI","raw":"97 0E 7A 47"}
+,{"tick":104430,"name":"Humidity","value":"7.015625","type":"AI","raw":"97 10 04 47"}
+,{"tick":104430,"name":"Temperature Humidity","value":"72.6","type":"AI","raw":"98 10 89 54"}
+,{"tick":104430,"name":"Humidity","value":"7.015625","type":"AI","raw":"97 10 04 47"}
+,{"tick":105430,"name":"Humidity","value":"7.457031","type":"AI","raw":"97 11 75 47"}
+,{"tick":106430,"name":"Humidity","value":"6.980469","type":"AI","raw":"97 12 FB 46"}
+,{"tick":113430,"name":"Humidity","value":"7.546875","type":"AI","raw":"97 19 8C 47"}
+,{"tick":118439,"name":"Milliseconds since last hour time","value":"118439","type":"Batch Info","raw":"1B A7 CE 01"}
+,{"tick":118439,"name":"Hold time","value":"Stopped","type":"Phase Info","raw":"41 00 00 00"}
+,{"tick":118439,"name":"Temperature Wash Tank","value":"32.4","type":"AI","raw":"A0 00 0C 50"}
+,{"tick":118439,"name":"Temperature Humidity","value":"72.1","type":"AI","raw":"98 00 81 54"}
+,{"tick":118439,"name":"Humidity","value":"7.453125","type":"AI","raw":"97 00 74 47"}
+,{"tick":118439,"name":"Temp. Wash Tank Verification","value":"32.2","type":"AI","raw":"A3 00 07 50"}
+,{"tick":118439,"name":"Wash pump pressure","value":"0.939453","type":"AI","raw":"B7 00 84 3B"}
+,{"tick":118439,"name":"Wash pump pressure verification","value":"0.938477","type":"AI","raw":"D2 00 82 3B"}
+,{"tick":118439,"name":"A0 Value","value":"0.000000","type":"AI","raw":"B0 00 00 00"}
+,{"tick":118469,"name":"Wash Pump","value":"Off","type":"DO","raw":"82 03 00 00"}
+,{"tick":118469,"name":"Wash pump pressure","value":"0.035980","type":"AI","raw":"B7 00 9B 28"}
+,{"tick":118469,"name":"Wash pump pressure verification","value":"0.203369","type":"AI","raw":"D2 00 82 32"}
+,{"tick":119439,"name":"Humidity","value":"9.164062","type":"AI","raw":"97 01 95 48"}
+,{"tick":120439,"name":"Humidity","value":"7.964844","type":"AI","raw":"97 02 F7 47"}
+,{"tick":121439,"name":"Humidity","value":"6.867188","type":"AI","raw":"97 03 DE 46"}
+,{"tick":122439,"name":"Humidity","value":"6.320312","type":"AI","raw":"97 04 52 46"}
+,{"tick":123439,"name":"Wash pump pressure verification","value":"-0.005524","type":"AI","raw":"D2 05 A8 9D"}
+,{"tick":123439,"name":"Wash pump pressure","value":"-0.003315","type":"AI","raw":"B7 05 CA 9A"}
+,{"tick":123439,"name":"Wash pump pressure verification","value":"-0.005524","type":"AI","raw":"D2 05 A8 9D"}
+,{"tick":124439,"name":"Humidity","value":"5.992188","type":"AI","raw":"97 06 FE 45"}
+,{"tick":125599,"name":"Drain Valve","value":"Off","type":"DO","raw":"82 CC 02 05"}
+,{"tick":125599,"name":"Drain pump","value":"On","type":"DO","raw":"82 CC 02 89"}
+,{"tick":126439,"name":"Humidity","value":"5.546875","type":"AI","raw":"97 08 8C 45"}
+,{"tick":130439,"name":"Humidity","value":"5.230469","type":"AI","raw":"97 0C 3B 45"}
+,{"tick":131439,"name":"Temperature Humidity","value":"71.6","type":"AI","raw":"98 0D 79 54"}
+,{"tick":131439,"name":"Humidity","value":"5.136719","type":"AI","raw":"97 0D 23 45"}
+,{"tick":132439,"name":"Temperature Onboard","value":"43.968750","type":"AI","raw":"CD 0E 7F 51"}
+,{"tick":132439,"name":"Temp. Wash Tank Verification","value":"32.8","type":"AI","raw":"A3 0E 18 50"}
+,{"tick":132439,"name":"Temperature Wash Tank","value":"32.9","type":"AI","raw":"A0 0E 1C 50"}
+,{"tick":132439,"name":"Temperature Humidity","value":"71.5","type":"AI","raw":"98 0E 78 54"}
+,{"tick":132439,"name":"Humidity","value":"5.117188","type":"AI","raw":"97 0E 1E 45"}
+,{"tick":135439,"name":"Wash Tank Low Level and Ctl","value":"0.202515","type":"AI","raw":"B1 11 7B 32"}
+,{"tick":136439,"name":"Wash Tank Low Level and Ctl","value":"0.091797","type":"AI","raw":"B1 12 E0 2D"}
+,{"tick":137439,"name":"Wash Tank Low Level and Ctl","value":"0.001229","type":"AI","raw":"B1 13 09 15"}
+,{"tick":137439,"name":"Temperature Wash Tank","value":"33.4","type":"AI","raw":"A0 13 2E 50"}
+,{"tick":137439,"name":"Temperature Humidity","value":"71.3","type":"AI","raw":"98 13 75 54"}
+,{"tick":137439,"name":"Humidity","value":"5.285156","type":"AI","raw":"97 13 49 45"}
+,{"tick":138439,"name":"Temp. Wash Tank Verification","value":"33.3","type":"AI","raw":"A3 14 2A 50"}
+,{"tick":138439,"name":"Temperature Wash Tank","value":"33.4","type":"AI","raw":"A0 14 2C 50"}
+,{"tick":138439,"name":"Temperature Humidity","value":"71.3","type":"AI","raw":"98 14 75 54"}
+,{"tick":138439,"name":"Humidity","value":"5.285156","type":"AI","raw":"97 14 49 45"}
+,{"tick":138439,"name":"Wash Tank Low Level and Ctl","value":"0.001042","type":"AI","raw":"B1 14 45 14"}
+,{"tick":139439,"name":"Humidity","value":"5.734375","type":"AI","raw":"97 15 BC 45"}
+,{"tick":139439,"name":"Wash Tank Low Level and Ctl","value":"0.001007","type":"AI","raw":"B1 15 20 14"}
+,{"tick":140439,"name":"Wash Tank Low Level and Ctl","value":"0.000973","type":"AI","raw":"B1 16 F9 13"}
+,{"tick":141439,"name":"Wash Tank Low Level and Ctl","value":"0.000950","type":"AI","raw":"B1 17 C9 13"}
+,{"tick":143439,"name":"Wash Tank Low Level and Ctl","value":"0.000930","type":"AI","raw":"B1 19 9E 13"}
+,{"tick":144439,"name":"Humidity","value":"6.058594","type":"AI","raw":"97 1A 0F 46"}
+,{"tick":147439,"name":"Wash Tank Low Level and Ctl","value":"0.000911","type":"AI","raw":"B1 1D 77 13"}
+,{"tick":151439,"name":"Temperature Humidity","value":"70.8","type":"AI","raw":"98 21 6D 54"}
+,{"tick":151439,"name":"Humidity","value":"6.332031","type":"AI","raw":"97 21 55 46"}
+,{"tick":151439,"name":"Wash Tank Low Level and Ctl","value":"0.000892","type":"AI","raw":"B1 21 4E 13"}
+,{"tick":153439,"name":"Temperature Wash Tank","value":"33.9","type":"AI","raw":"A0 23 3E 50"}
+,{"tick":153439,"name":"Temperature Humidity","value":"70.8","type":"AI","raw":"98 23 6C 54"}
+,{"tick":153439,"name":"Humidity","value":"6.398438","type":"AI","raw":"97 23 66 46"}
+,{"tick":157439,"name":"Temp. Wash Tank Verification","value":"33.8","type":"AI","raw":"A3 27 3B 50"}
+,{"tick":157439,"name":"Temperature Wash Tank","value":"33.9","type":"AI","raw":"A0 27 3E 50"}
+,{"tick":157439,"name":"Temperature Humidity","value":"70.6","type":"AI","raw":"98 27 6A 54"}
+,{"tick":157439,"name":"Humidity","value":"6.500000","type":"AI","raw":"97 27 80 46"}
+,{"tick":172439,"name":"Temperature Humidity","value":"70.1","type":"AI","raw":"98 36 61 54"}
+,{"tick":172439,"name":"Humidity","value":"6.597656","type":"AI","raw":"97 36 99 46"}
+,{"tick":177009,"name":"Drain pump","value":"Off","type":"DO","raw":"82 E1 16 09"}
+,{"tick":177009,"name":"IMS status","value":"Verified","type":"Phase Info","raw":"20 01 00 00"}
+,{"tick":177009,"name":"Flow Chemical 1","value":"0.000000","type":"FI","raw":"AA 3A 00 00"}
+,{"tick":177009,"name":"Flow Chemical 2","value":"0.000000","type":"FI","raw":"AB 3A 00 00"}
+,{"tick":177009,"name":"Flow Chemical 3","value":"0.000000","type":"FI","raw":"AC 3A 00 00"}
+,{"tick":177009,"name":"Flow Chemical 4","value":"0.000000","type":"FI","raw":"AD 3A 00 00"}
+,{"tick":177009,"name":"Flow Water 1","value":"30.281250","type":"FI","raw":"AE 3A 92 4F"}
+,{"tick":177009,"name":"Flow Water Verification","value":"31.234375","type":"FI","raw":"AF 3A CF 4F"}
+,{"tick":177009,"name":"Temperature Wash Tank","value":"34.2","type":"AI","raw":"A0 3A 47 50"}
+,{"tick":177009,"name":"Temperature Humidity","value":"69.9","type":"AI","raw":"98 3A 5F 54"}
+,{"tick":177009,"name":"Humidity","value":"6.656250","type":"AI","raw":"97 3A A8 46"}
+,{"tick":177009,"name":"Temp. Wash Tank Verification","value":"34.1","type":"AI","raw":"A3 3A 44 50"}
+,{"tick":177009,"name":"Temperature Drying Unit In","value":"164.2","type":"AI","raw":"BE 3A 22 59"}
+,{"tick":177009,"name":"Temperature Onboard","value":"42.968750","type":"AI","raw":"A8 3A 5F 51"}
+,{"tick":177009,"name":"Temperature Onboard","value":"44.687500","type":"AI","raw":"A9 3A 96 51"}
+,{"tick":177009,"name":"Temperature Onboard","value":"43.500000","type":"AI","raw":"CD 3A 70 51"}
+,{"tick":177009,"name":"A0 Value","value":"0.000000","type":"AI","raw":"B0 3A 00 00"}
+,{"tick":177009,"name":"Humidity","value":"6.656250","type":"AI","raw":"97 3A A8 46"}
+,{"tick":177009,"name":"Outlet air pressure","value":"0.002092","type":"AI","raw":"D0 3A 49 18"}
+,{"tick":177009,"name":"Inlet air pressure","value":"0.002201","type":"AI","raw":"D1 3A 82 18"}
+,{"tick":177009,"name":"Wash pump pressure","value":"-0.003788","type":"AI","raw":"B7 3A C2 9B"}
+,{"tick":177009,"name":"Wash pump pressure verification","value":"-0.005524","type":"AI","raw":"D2 3A A8 9D"}
+,{"tick":177009,"name":"Wash Tank Low Level(4-20mA)","value":"1.000000","type":"AI","raw":"B8 3A 00 3C"}
+,{"tick":177009,"name":"Wash Tank Low Level and Ctl","value":"0.000897","type":"AI","raw":"B1 3A 59 13"}
+,{"tick":177009,"name":"Wash Tank Filling Level","value":"0.000000","type":"AI","raw":"B2 3A 00 00"}
+,{"tick":177009,"name":"Level Chemical Canister 3","value":"0.000000","type":"AI","raw":"B5 3A 00 00"}
+,{"tick":177009,"name":"Level Chemical Canister 4","value":"0.000000","type":"AI","raw":"B6 3A 00 00"}
+,{"tick":177009,"name":"Level Chemical Canister 1","value":"0.160645","type":"AI","raw":"B3 3A 24 31"}
+,{"tick":177009,"name":"Level Chemical Canister 2","value":"0.000000","type":"AI","raw":"B4 3A 00 00"}
+,{"tick":177009,"name":"Motor speed","value":"0.000000","type":"AO","raw":"DC 3A 00 00"}
+,{"tick":177009,"name":"Motor Speed","value":"0.000000","type":"AO","raw":"DD 3A 00 00"}
+,{"tick":177009,"name":"Phase duration","value":"177","type":"Phase Info","raw":"11 B1 00 00"}
+,{"tick":177009,"name":"Pause duration","value":"0","type":"Phase Info","raw":"12 00 00 00"}
+,{"tick":177009,"name":"Hold time","value":"30","type":"Phase Info","raw":"13 1E 00 00"}
+,{"tick":177009,"name":"Program minimum temperature","value":"32.281250","type":"Phase Info","raw":"EA 09 50 00"}
+,{"tick":177009,"name":"Program minimum temperature verification","value":"32.093750","type":"Phase Info","raw":"EB 03 50 00"}
+,{"tick":177009,"name":"Program maximum temperature","value":"32.843750","type":"Phase Info","raw":"23 1B 50 00"}
+,{"tick":177009,"name":"Program maximum temperature verification","value":"32.687500","type":"Phase Info","raw":"24 16 50 00"}
+,{"tick":177009,"name":"Conductivity","value":"0.218750","type":"Phase Info","raw":"2E 00 33 00"}
+,{"tick":177009,"name":"Conductivity verification","value":"-1.000000","type":"Phase Info","raw":"31 00 BC 00"}
+,{"tick":177009,"name":"Phase minimum pressure","value":"0.928711","type":"Phase Info","raw":"2F 6E 3B 00"}
+,{"tick":177009,"name":"Phase minimum pressure verification","value":"inf","type":"Phase Info","raw":"21 00 FC 00"}
+,{"tick":177009,"name":"Phase maximum pressure","value":"0.939453","type":"Phase Info","raw":"30 84 3B 00"}
+,{"tick":177009,"name":"Phase maximum pressure verification","value":"inf","type":"Phase Info","raw":"22 00 FC 00"}
+,{"tick":177009,"name":"Ended status","value":"Completed","type":"Phase Info","raw":"3B 01 00 00"}
+,{"tick":177009,"name":"Flow Chemical 1","value":"0.000000","type":"FI","raw":"AA 3A 00 00"}
+,{"tick":177009,"name":"Flow Chemical 2","value":"0.000000","type":"FI","raw":"AB 3A 00 00"}
+,{"tick":177009,"name":"Flow Chemical 3","value":"0.000000","type":"FI","raw":"AC 3A 00 00"}
+,{"tick":177009,"name":"Flow Chemical 4","value":"0.000000","type":"FI","raw":"AD 3A 00 00"}
+,{"tick":177009,"name":"Flow Water 1","value":"30.281250","type":"FI","raw":"AE 3A 92 4F"}
+,{"tick":177009,"name":"Flow Water Verification","value":"31.234375","type":"FI","raw":"AF 3A CF 4F"}
+,{"tick":177009,"name":"Temperature Wash Tank","value":"34.2","type":"AI","raw":"A0 3A 47 50"}
+,{"tick":177009,"name":"Temperature Humidity","value":"69.9","type":"AI","raw":"98 3A 5F 54"}
+,{"tick":177009,"name":"Humidity","value":"6.656250","type":"AI","raw":"97 3A A8 46"}
+,{"tick":177009,"name":"Temp. Wash Tank Verification","value":"34.1","type":"AI","raw":"A3 3A 44 50"}
+,{"tick":177009,"name":"Temperature Drying Unit In","value":"164.2","type":"AI","raw":"BE 3A 22 59"}
+,{"tick":177009,"name":"Temperature Onboard","value":"42.968750","type":"AI","raw":"A8 3A 5F 51"}
+,{"tick":177009,"name":"Temperature Onboard","value":"44.718750","type":"AI","raw":"A9 3A 97 51"}
+,{"tick":177009,"name":"Temperature Onboard","value":"43.500000","type":"AI","raw":"CD 3A 70 51"}
+,{"tick":177009,"name":"A0 Value","value":"0.000000","type":"AI","raw":"B0 3A 00 00"}
+,{"tick":177009,"name":"Humidity","value":"6.656250","type":"AI","raw":"97 3A A8 46"}
+,{"tick":177009,"name":"Outlet air pressure","value":"0.002092","type":"AI","raw":"D0 3A 49 18"}
+,{"tick":177009,"name":"Inlet air pressure","value":"0.002222","type":"AI","raw":"D1 3A 8D 18"}
+,{"tick":177009,"name":"Wash pump pressure","value":"-0.003788","type":"AI","raw":"B7 3A C2 9B"}
+,{"tick":177009,"name":"Wash pump pressure verification","value":"-0.005524","type":"AI","raw":"D2 3A A8 9D"}
+,{"tick":177009,"name":"Wash Tank Low Level(4-20mA)","value":"0.000000","type":"AI","raw":"B8 3A 00 00"}
+,{"tick":177009,"name":"Wash Tank Low Level and Ctl","value":"0.000897","type":"AI","raw":"B1 3A 59 13"}
+,{"tick":177009,"name":"Wash Tank Filling Level","value":"0.000000","type":"AI","raw":"B2 3A 00 00"}
+,{"tick":177009,"name":"Level Chemical Canister 3","value":"0.000000","type":"AI","raw":"B5 3A 00 00"}
+,{"tick":177009,"name":"Level Chemical Canister 4","value":"0.000000","type":"AI","raw":"B6 3A 00 00"}
+,{"tick":177009,"name":"Level Chemical Canister 1","value":"0.160645","type":"AI","raw":"B3 3A 24 31"}
+,{"tick":177009,"name":"Level Chemical Canister 2","value":"0.000000","type":"AI","raw":"B4 3A 00 00"}
+,{"tick":177009,"name":"Motor speed","value":"0.000000","type":"AO","raw":"DC 3A 00 00"}
+,{"tick":177009,"name":"Motor Speed","value":"0.000000","type":"AO","raw":"DD 3A 00 00"}
+,{"tick":177009,"name":"Program duration","value":"177","type":"Program Info","raw":"08 B1 00 00"}
+,{"tick":177009,"name":"Program completed status","value":"Completed","type":"Program Info","raw":"0C 01 00 00"}
+,{"tick":177009,"name":"Phase started","value":"11","type":"Phase Info","raw":"32 0B 00 00"}
+,{"tick":177009,"name":"Phase type","value":"Unloading","type":"Phase Settings","raw":"33 08 00 00"}
+,{"tick":177009,"name":"State change","value":"Main:ExecuteUnloading","type":"Batch Info","raw":"1D 3A 08 02"}
+,{"tick":177009,"name":"State change","value":"Main:ExecuteUnloadingCloseDoor","type":"Batch Info","raw":"1D 3A 09 02"}
+,{"tick":177009,"name":"State change","value":"Main:ExecuteUnloadingOpenLoadingDoor","type":"Batch Info","raw":"1D 3A 0A 02"}
+,{"tick":191439,"name":"Temperature Humidity","value":"69.4","type":"AI","raw":"98 49 57 54"}
+,{"tick":191439,"name":"Humidity","value":"6.765625","type":"AI","raw":"97 49 C4 46"}
+,{"tick":199439,"name":"Temp. Wash Tank Verification","value":"34.7","type":"AI","raw":"A3 51 55 50"}
+,{"tick":199439,"name":"Temperature Wash Tank","value":"34.7","type":"AI","raw":"A0 51 57 50"}
+,{"tick":199439,"name":"Temperature Humidity","value":"69.2","type":"AI","raw":"98 51 53 54"}
+,{"tick":199439,"name":"Humidity","value":"6.773438","type":"AI","raw":"97 51 C6 46"}
+,{"tick":201929,"name":"Motor Direction Relay 0","value":"On","type":"DO","raw":"82 9D 20 8F"}
+,{"tick":201929,"name":"Motor speed","value":"1.000000","type":"AO","raw":"DC 53 00 3C"}
+,{"tick":202439,"name":"Door 1 Open (Cam Switch)","value":"On","type":"DI","raw":"64 D0 20 86"}
+,{"tick":202549,"name":"Door 1 Open (Cam Switch)","value":"Off","type":"DI","raw":"64 DB 20 06"}
+,{"tick":202579,"name":"Door1 Closed","value":"Off","type":"DI","raw":"64 DE 20 0C"}
+,{"tick":202579,"name":"Humidity","value":"7.328125","type":"AI","raw":"97 54 54 47"}
+,{"tick":202579,"name":"Motor speed","value":"75.000000","type":"AO","raw":"DC 54 B0 54"}
+,{"tick":203439,"name":"Humidity","value":"15.031250","type":"AI","raw":"97 55 84 4B"}
+,{"tick":204029,"name":"Door 1 Open (Cam Switch)","value":"On","type":"DI","raw":"64 6F 21 86"}
+,{"tick":204179,"name":"Door 1 Open (Cam Switch)","value":"Off","type":"DI","raw":"64 7E 21 06"}
+,{"tick":204439,"name":"Humidity","value":"17.765625","type":"AI","raw":"97 56 71 4C"}
+,{"tick":205739,"name":"Door 1 Open (Cam Switch)","value":"On","type":"DI","raw":"64 1A 22 86"}
+,{"tick":205889,"name":"Door 1 Open (Cam Switch)","value":"Off","type":"DI","raw":"64 29 22 06"}
+,{"tick":206439,"name":"Humidity","value":"19.921875","type":"AI","raw":"97 58 FB 4C"}
+,{"tick":207459,"name":"Door 1 Open (Cam Switch)","value":"On","type":"DI","raw":"64 C6 22 86"}
+,{"tick":207609,"name":"Door 1 Open (Cam Switch)","value":"Off","type":"DI","raw":"64 D5 22 06"}
+,{"tick":207609,"name":"Humidity","value":"21.125000","type":"AI","raw":"97 59 48 4D"}
+,{"tick":207609,"name":"Temperature Humidity","value":"68.6","type":"AI","raw":"98 59 4A 54"}
+,{"tick":207609,"name":"Humidity","value":"21.125000","type":"AI","raw":"97 59 48 4D"}
+,{"tick":209169,"name":"Door 1 Open (Cam Switch)","value":"On","type":"DI","raw":"64 71 23 86"}
+,{"tick":209169,"name":"Motor speed","value":"74.000000","type":"AO","raw":"DC 5A A0 54"}
+,{"tick":209329,"name":"Door 1 Open (Cam Switch)","value":"Off","type":"DI","raw":"64 81 23 06"}
+,{"tick":209439,"name":"Humidity","value":"22.421875","type":"AI","raw":"97 5B 9B 4D"}
+,{"tick":209439,"name":"Motor speed","value":"20.000000","type":"AO","raw":"DC 5B 00 4D"}
+,{"tick":211439,"name":"Temperature Onboard","value":"42.968750","type":"AI","raw":"CD 5D 5F 51"}
+,{"tick":212439,"name":"Temperature Humidity","value":"68.1","type":"AI","raw":"98 5E 42 54"}
+,{"tick":212439,"name":"Humidity","value":"23.437500","type":"AI","raw":"97 5E DC 4D"}
+,{"tick":213919,"name":"Door 1 Open (Cam Switch)","value":"On","type":"DI","raw":"64 4C 25 86"}
+,{"tick":213919,"name":"Motor speed","value":"0.000000","type":"AO","raw":"DC 5F 00 00"}
+,{"tick":213929,"name":"Motor Direction Relay 0","value":"Off","type":"DO","raw":"82 4D 25 0F"}
+,{"tick":213929,"name":"State change","value":"Main:Completing","type":"Batch Info","raw":"1D 5F 12 02"}
+,{"tick":213929,"name":"Ended status","value":"Completed","type":"Phase Info","raw":"3B 01 00 00"}
+,{"tick":213929,"name":"State change","value":"Main:Complete","type":"Batch Info","raw":"1D 5F 13 02"}
+,{"tick":213929,"name":"Flow Chemical 1","value":"0.000000","type":"FI","raw":"AA 5F 00 00"}
+,{"tick":213929,"name":"Flow Chemical 2","value":"0.000000","type":"FI","raw":"AB 5F 00 00"}
+,{"tick":213929,"name":"Flow Chemical 3","value":"0.000000","type":"FI","raw":"AC 5F 00 00"}
+,{"tick":213929,"name":"Flow Chemical 4","value":"0.000000","type":"FI","raw":"AD 5F 00 00"}
+,{"tick":213929,"name":"Flow Water 1","value":"30.281250","type":"FI","raw":"AE 5F 92 4F"}
+,{"tick":213929,"name":"Flow Water Verification","value":"31.234375","type":"FI","raw":"AF 5F CF 4F"}
+,{"tick":213929,"name":"Temperature Wash Tank","value":"34.3","type":"AI","raw":"A0 5F 49 50"}
+,{"tick":213929,"name":"Temperature Humidity","value":"68.0","type":"AI","raw":"98 5F 40 54"}
+,{"tick":213929,"name":"Humidity","value":"23.609375","type":"AI","raw":"97 5F E7 4D"}
+,{"tick":213929,"name":"Temp. Wash Tank Verification","value":"34.2","type":"AI","raw":"A3 5F 47 50"}
+,{"tick":213929,"name":"Temperature Drying Unit In","value":"164.2","type":"AI","raw":"BE 5F 22 59"}
+,{"tick":213929,"name":"Temperature Onboard","value":"42.906250","type":"AI","raw":"A8 5F 5D 51"}
+,{"tick":213929,"name":"Temperature Onboard","value":"44.781250","type":"AI","raw":"A9 5F 99 51"}
+,{"tick":213929,"name":"Temperature Onboard","value":"42.968750","type":"AI","raw":"CD 5F 5F 51"}
+,{"tick":213929,"name":"A0 Value","value":"0.000000","type":"AI","raw":"B0 5F 00 00"}
+,{"tick":213929,"name":"Humidity","value":"23.609375","type":"AI","raw":"97 5F E7 4D"}
+,{"tick":213929,"name":"Outlet air pressure","value":"0.002098","type":"AI","raw":"D0 5F 4C 18"}
+,{"tick":213929,"name":"Inlet air pressure","value":"0.002239","type":"AI","raw":"D1 5F 96 18"}
+,{"tick":213929,"name":"Wash pump pressure","value":"-0.003315","type":"AI","raw":"B7 5F CA 9A"}
+,{"tick":213929,"name":"Wash pump pressure verification","value":"-0.005524","type":"AI","raw":"D2 5F A8 9D"}
+,{"tick":213929,"name":"Wash Tank Low Level(4-20mA)","value":"1.000000","type":"AI","raw":"B8 5F 00 3C"}
+,{"tick":213929,"name":"Wash Tank Low Level and Ctl","value":"0.000895","type":"AI","raw":"B1 5F 55 13"}
+,{"tick":213929,"name":"Wash Tank Filling Level","value":"0.000000","type":"AI","raw":"B2 5F 00 00"}
+,{"tick":213929,"name":"Level Chemical Canister 3","value":"0.000000","type":"AI","raw":"B5 5F 00 00"}
+,{"tick":213929,"name":"Level Chemical Canister 4","value":"0.000000","type":"AI","raw":"B6 5F 00 00"}
+,{"tick":213929,"name":"Level Chemical Canister 1","value":"0.160645","type":"AI","raw":"B3 5F 24 31"}
+,{"tick":213929,"name":"Level Chemical Canister 2","value":"0.000000","type":"AI","raw":"B4 5F 00 00"}
+,{"tick":213929,"name":"Motor speed","value":"0.000000","type":"AO","raw":"DC 5F 00 00"}
+,{"tick":213929,"name":"Motor Speed","value":"0.000000","type":"AO","raw":"DD 5F 00 00"}
+,{"tick":213950,"name":"Milliseconds since last hour time","value":"213950","type":"Batch Info","raw":"1B BE 43 03"}
+,{"tick":213950,"name":"End log","value":"4","type":"Batch Info","raw":"19 04 00 00"}
+]
+}
