@@ -105,23 +105,18 @@ end
 
 %% ---------------- Git upload ----------------
 if doGitUpload
-    repoDir = pwd;                                    % must be inside a git repo with a remote
-    candidates = [agentOut, saveDir, pngFile];
-    candidates = candidates(strlength(candidates) > 0);
-    filesToAdd = candidates(isfile(candidates) | isfolder(candidates));
-
-    if isempty(filesToAdd)
-        warning("Nothing to upload.");
-    else
-        commitMsg = "Trained agent " + string(datetime("now","Format","yyyy-MM-dd HH:mm"));
-        try
-            gitRun(repoDir, "add " + strjoin("""" + filesToAdd + """", " "));
-            gitRun(repoDir, "commit -m """ + commitMsg + """", true);  % allow "nothing to commit"
-            gitRun(repoDir, "push");
-            disp("Git upload finished.");
-        catch ME
-            warning("Git upload failed: %s\nYour files are still saved locally.", ME.message);
-        end
+    %% Git upload
+    repoDir    = pwd;
+    candidates = ["TrainedFanHeaterAgent_v2.mat", "savedAgents_run"];
+    filesToAdd = candidates(isfile(candidates) | isfolder(candidates));   % only existing paths
+    commitMsg  = "Trained agent " + string(datetime("now","Format","yyyy-MM-dd HH:mm"));
+    try
+        gitRun(repoDir, "add " + strjoin("""" + filesToAdd + """", " "));
+        gitRun(repoDir, "commit -m """ + commitMsg + """", true);
+        gitRun(repoDir, "push");
+        disp("Git upload finished.");
+    catch ME
+        warning("Git upload failed: %s", ME.message);
     end
 end
 
