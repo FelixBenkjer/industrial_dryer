@@ -9,7 +9,7 @@ mdl            = "dryer_model";
 agentBlock     = mdl + "/Reinforment learning/ID";
 Ts             = 20;
 targetScore    = 135;                   % average reward at which training stops
-saveScore      = -2000;                   % episode reward that triggers save + upload
+saveScore      = 120;                 % TEST VALUE, set back to 120 % episode reward that triggers save + upload
 avgWindow      = 30;                    % episodes used for the average reward
 maxEpisodes    = 100000;                % safety cap (effectively "no limit")
 useParallel    = true;                  % set false to train serially
@@ -54,7 +54,7 @@ trainOpts = rlTrainingOptions( ...
     "ScoreAveragingWindowLength", avgWindow, ...
     "StopOnError", "on", ...
     "SaveAgentCriteria", "Custom", ...
-    "SaveAgentValue", @(stats) saveAndUpload(stats, saveScore, repoDir, saveDir, doGitUpload), ...
+    "SaveAgentValue", @(stats) saveAndUpload(stats, agent, saveScore, repoDir, saveDir, doGitUpload), ...
     "SaveAgentDirectory", saveDir, ...
     "UseParallel", useParallel);
 
@@ -73,7 +73,6 @@ try
     trainingStats = train(agent, env, trainOpts);
 catch ME
     warning("RLsetup:trainingStopped", "%s", "Training stopped with an error: " + ME.message);
-    warning("RLsetup:gitUploadFailed", "%s", "Git upload failed: " + ME.message);
 end
 
 agentOut = "TrainedFanHeaterAgent_v2.mat";
@@ -119,23 +118,21 @@ if doGitUpload
 end
 
 %% ---------------- Local functions (must stay at the end of the script) ----------------
-function flag = saveAndUpload(stats, saveScore, repoDir, saveDir, doGitUpload)
-    % Called by train after each episode. flag = true makes train save the agent.
-    % The file is written after this function returns, so it is uploaded on the
-    % next call (one episode later).
-    persistent uploaded
-    flag = stats.EpisodeReward(end) >= saveScore;
+function flag = saveAndUpload(stats, agent, saveScore, repoDir, saveDir, doGitUpload)
+    % Called by train after each episode. Saves the agent here (not by train),
+    % so the file exists and can be pushed immediately.
+    flag = false;                            % stops train saving a second copy
+    episode = stats.EpisodeIndex(end);
+    reward  = stats.EpisodeReward(end);
+    if reward < saveScore, return; end
 
-    if ~doGitUpload, return; end
-    files = dir(fullfile(saveDir, "*.mat"));
-    if isempty(files), return; end
-    paths = fullfile(saveDir, string({files.name}));
-    newPaths = setdiff(paths, uploaded);
-    if isempty(newPaths), return; end
+    if ~isfolder(saveDir), mkdir(saveDir); end
+    agentFile = fullfile(saveDir, "Agent" + episode + ".mat");
+    saved_agent = agent;
+    save(agentFile, "saved_agent");
 
-    if gitUpload(repoDir, newPaths, "Agent(s) scoring >= " + saveScore + ": " + ...
-            strjoin(newPaths, ", "))
-        uploaded = [uploaded, newPaths];
+    if doGitUpload
+        gitUpload(repoDir, agentFile, sprintf("Agent %d, reward %.1f", episode, reward));
     end
 end
 
@@ -145,13 +142,12 @@ function ok = gitUpload(repoDir, paths, commitMsg)
     if isempty(paths), return; end
     setenv("GIT_TERMINAL_PROMPT", "0");   % fail instead of waiting for a password
     try
-        gitRun(repoDir, "add .");
+        gitRun(repoDir, "add -f " + strjoin("""" + paths + """", " "));
         gitRun(repoDir, "commit -m """ + commitMsg + """", true);
         gitRun(repoDir, "push");
         ok = true;
         disp("Git upload finished.");
     catch ME
-        warning("RLsetup:trainingStopped", "%s", "Training stopped with an error: " + ME.message);
         warning("RLsetup:gitUploadFailed", "%s", "Git upload failed: " + ME.message);
     end
 end
