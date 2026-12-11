@@ -1,20 +1,24 @@
 %% Reinforcement Learning: train a NEW SAC agent from scratch
 %  - random initial weights (no pre-trained agent is loaded)
 %  - trains until a target average reward is reached
-%  - saves the agent, a PNG of the training progress, and pushes to git
+%  - saves and pushes every agent whose episode reward reaches saveScore
+%  - at the end, saves the final agent and a PNG of the progress, and pushes them
 
 %% ---------------- User settings ----------------
 mdl            = "dryer_model";
 agentBlock     = mdl + "/Reinforment learning/ID";
 Ts             = 20;
 targetScore    = 135;                   % average reward at which training stops
+saveScore      = -2000;                   % episode reward that triggers save + upload
 avgWindow      = 30;                    % episodes used for the average reward
 maxEpisodes    = 100000;                % safety cap (effectively "no limit")
 useParallel    = true;                  % set false to train serially
 numWorkers     = 4;                     % below your physical core count
 runSanityCheck = true;                  % 5-step serial test before training
 doGitUpload    = true;                  % push results to git at the end
-saveDir        = "savedAgents_run";
+runName        = string(datetime("now","Format","yyyyMMdd_HHmmss"));
+saveDir        = "savedAgents_run_" + runName;  % new folder per run, nothing gets overwritten
+repoDir        = pwd;                   % must be inside your git repository
 
 %% ---------------- Observation / action specs ----------------
 % Observations: [Relative humidity; Chamber temperature]
@@ -49,6 +53,8 @@ trainOpts = rlTrainingOptions( ...
     "StopTrainingValue", targetScore, ...
     "ScoreAveragingWindowLength", avgWindow, ...
     "StopOnError", "on", ...
+    "SaveAgentCriteria", "Custom", ...
+    "SaveAgentValue", @(stats) saveAndUpload(stats, saveScore, repoDir, saveDir, doGitUpload), ...
     "SaveAgentDirectory", saveDir, ...
     "UseParallel", useParallel);
 
@@ -62,12 +68,12 @@ if useParallel
 end
 
 %% ---------------- Train ----------------
-runName = string(datetime("now","Format","yyyyMMdd_HHmm"));
 trainingStats = [];
 try
     trainingStats = train(agent, env, trainOpts);
 catch ME
-    warning("Training stopped with an error: %s", ME.message);
+    warning("RLsetup:trainingStopped", "%s", "Training stopped with an error: " + ME.message);
+    warning("RLsetup:gitUploadFailed", "%s", "Git upload failed: " + ME.message);
 end
 
 agentOut = "TrainedFanHeaterAgent_v2.mat";
@@ -103,24 +109,53 @@ if ~isempty(trainingStats)
     disp("Saved " + pngFile);
 end
 
-%% ---------------- Git upload ----------------
+%% ---------------- Final git upload ----------------
+% Also catches the last qualifying agent and any upload that failed during training.
 if doGitUpload
-    %% Git upload
-    repoDir    = pwd;
-    candidates = ["TrainedFanHeaterAgent_v2.mat", "savedAgents_run"];
+    candidates = [agentOut, saveDir, pngFile];
+    candidates = candidates(candidates ~= "");
     filesToAdd = candidates(isfile(candidates) | isfolder(candidates));   % only existing paths
-    commitMsg  = "Trained agent " + string(datetime("now","Format","yyyy-MM-dd HH:mm"));
-    try
-        gitRun(repoDir, "add " + strjoin("""" + filesToAdd + """", " "));
-        gitRun(repoDir, "commit -m """ + commitMsg + """", true);
-        gitRun(repoDir, "push");
-        disp("Git upload finished.");
-    catch ME
-        warning("Git upload failed: %s", ME.message);
-    end
+    gitUpload(repoDir, filesToAdd, "Training results " + runName);
 end
 
 %% ---------------- Local functions (must stay at the end of the script) ----------------
+function flag = saveAndUpload(stats, saveScore, repoDir, saveDir, doGitUpload)
+    % Called by train after each episode. flag = true makes train save the agent.
+    % The file is written after this function returns, so it is uploaded on the
+    % next call (one episode later).
+    persistent uploaded
+    flag = stats.EpisodeReward(end) >= saveScore;
+
+    if ~doGitUpload, return; end
+    files = dir(fullfile(saveDir, "*.mat"));
+    if isempty(files), return; end
+    paths = fullfile(saveDir, string({files.name}));
+    newPaths = setdiff(paths, uploaded);
+    if isempty(newPaths), return; end
+
+    if gitUpload(repoDir, newPaths, "Agent(s) scoring >= " + saveScore + ": " + ...
+            strjoin(newPaths, ", "))
+        uploaded = [uploaded, newPaths];
+    end
+end
+
+function ok = gitUpload(repoDir, paths, commitMsg)
+    % Never throws, so a git or network problem cannot stop training.
+    ok = false;
+    if isempty(paths), return; end
+    setenv("GIT_TERMINAL_PROMPT", "0");   % fail instead of waiting for a password
+    try
+        gitRun(repoDir, "add .");
+        gitRun(repoDir, "commit -m """ + commitMsg + """", true);
+        gitRun(repoDir, "push");
+        ok = true;
+        disp("Git upload finished.");
+    catch ME
+        warning("RLsetup:trainingStopped", "%s", "Training stopped with an error: " + ME.message);
+        warning("RLsetup:gitUploadFailed", "%s", "Git upload failed: " + ME.message);
+    end
+end
+
 function [status, out] = gitRun(repoDir, args, allowFail)
     if nargin < 3, allowFail = false; end
     cmd = sprintf('git -C "%s" %s', repoDir, args);
